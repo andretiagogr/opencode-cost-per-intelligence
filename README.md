@@ -4,6 +4,8 @@ Cost per task for every model on OpenCode Go pricing, with DeepSeek at both peak
 and off-peak rates, plus a Go costs & workload calculator with raw input,
 cache-read and output prices.
 
+**Live: https://andretiagogr.github.io/opencode-cost-per-intelligence/**
+
 Fork of [xhang1108/opencode-cost-per-intelligence](https://github.com/xhang1108/opencode-cost-per-intelligence).
 
 ![Page](preview.jpg)
@@ -73,8 +75,8 @@ cache) with `data/go-models.json` as the fallback. Current numbers:
 | Go $/task | AA $/task × $10 ÷ monthly allowance |
 | Contributor $/task | AA $/task × 0.0531 (contributor ÷ standard blended price, 7:2:1) × $10 ÷ monthly allowance |
 | DeepSeek off-peak | peak × 0.5 for cost/task and the Go effective price |
-| Two rows | A model AA has measured and Go sells in both modes is listed twice: standard and Go Contributor (or Beam's free tier) |
-| Go free tier | $0/task, no monthly allowance (limited regions, limited time, daily request cap) |
+| Two rows | A model AA has measured and Go sells in both modes is listed twice: standard and Go Contributor |
+| Unlimited allowance | $0/task: Go meters no monthly allowance for the model (may still be Contributor mode) |
 | $/point | Go $/task ÷ Intelligence Index |
 | Tasks per $10 | monthly allowance ÷ AA $/task |
 | Go workload cost | fresh input × input + cached input × cache-read + output × output |

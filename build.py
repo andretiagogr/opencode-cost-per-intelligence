@@ -1,4 +1,4 @@
-import copy, json, re, os
+import copy, json, re, os, sys
 from datetime import datetime
 
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -61,16 +61,28 @@ go_norm = {norm(k): (k, go_value(v)) for k, v in GO.items()}
 
 # AA and Go list the same model under different product names. Verified against
 # Go canonical_id reflection/beam-1.0-501b-a23b and AA slug reflection-beam.
+# Go's page also appends status badges to the name ("New", "Free", "Preview") that come
+# and go as a model settles, so each alias lists every name it may appear under, most
+# preferred first. A name that has gone falls through to the normal matching instead of
+# failing the build: on 2026-12-01 Go renamed "Beam Free" to "Beam New" and "Hy4 New" to
+# "Hy4", and the hard lookup took the whole daily refresh down with a KeyError.
 GO_ALIASES = {
-    'beam10': 'Beam Free',        # AA Beam 1.0 / Go Beam Free — canonical reflection/beam-1.0-501b-a23b
-    'tencenthy4': 'Hy4 New',      # AA Tencent Hy4 / Go Hy4 — canonical tencent/hy4 (release 2026-11-03/04)
+    # AA Beam 1.0 / Go Beam — canonical reflection/beam-1.0-501b-a23b
+    'beam10': ('Beam New', 'Beam Free'),
+    # AA Tencent Hy4 / Go Hy4 — canonical tencent/hy4 (release 2026-11-03/04)
+    'tencenthy4': ('Hy4', 'Hy4 New'),
+    # AA still lists the preview name after Go promoted the model to "New"
+    'step5preview': ('Step 5 New', 'Step 5 Preview'),
 }
 
 def match(name):
     n = norm(name)
     if n in GO_ALIASES:
-        go_name = GO_ALIASES[n]
-        return (norm(go_name), go_name, go_norm[norm(go_name)][1])
+        for candidate in GO_ALIASES[n]:
+            if norm(candidate) in go_norm:
+                return (norm(candidate), candidate, go_norm[norm(candidate)][1])
+        print(f'alias miss: {name!r} is listed in Go under none of {GO_ALIASES[n]} '
+              f'— renamed again? update GO_ALIASES in build.py', file=sys.stderr)
     # exact
     if n in go_norm:
         orig, rec = go_norm[n]
@@ -92,7 +104,8 @@ def match(name):
                 best = (gn, orig, rec)
     return best
 
-def make_row(m, slug, used, go_name, limit, limited, source, pricing_mode, label=None, eff_override=None):
+def make_row(m, slug, used, go_name, limit, limited, source, pricing_mode, label=None, eff_override=None,
+             contributor=False):
     ii = m['intelligence_index']
     cpt = m['cost_per_task']
     if eff_override is not None:
@@ -101,7 +114,7 @@ def make_row(m, slug, used, go_name, limit, limited, source, pricing_mode, label
         eff = used * (PLAN_PRICE / limit)
     else:
         eff = used
-    return {
+    row = {
         'name': m['name'],
         'label': label or m['name'],          # chart/tooltip name; tells the two tiers apart
         'slug': slug,
@@ -121,6 +134,11 @@ def make_row(m, slug, used, go_name, limit, limited, source, pricing_mode, label
         'median_output_tokens_per_second': m.get('median_output_tokens_per_second'),
         'release_date': m.get('release_date'),
     }
+    if contributor:
+        # Contributor mode is a separate fact from the pricing mode: an unlimited-allowance
+        # model can still be Contributor, and the page badges the two independently.
+        row['go_contributor'] = True
+    return row
 
 rows = []
 for m in AA['models']:
@@ -133,12 +151,14 @@ for m in AA['models']:
     go_name = hit[1]
     limit, contributor, limited = hit[2]
     if limit is None:
-        # Go free tier: no monthly allowance and $0/task. Keep the AA list-price
-        # row for reference, and add a Go row at $0 — same two-row pattern as
-        # Contributor, but the cheaper side is free rather than discounted.
+        # Unlimited allowance: Go meters none of this model's usage, so a task costs
+        # nothing against the plan. That is not the same as the free models Go's FAQ
+        # describes (a separate daily-request-capped tier), so the row is labelled
+        # "Unlimited"; it may still be Contributor mode, which is badged separately.
         rows.append(make_row(m, m['slug'], m['cost_per_task'], None, None, None, 'AA provider', 'aa-standard'))
-        rows.append(make_row(m, m['slug'] + '-go-free', m['cost_per_task'], go_name, None, limited,
-                             'Go (free)', 'go-free', label=go_name, eff_override=0))
+        rows.append(make_row(m, m['slug'] + '-go-unlimited', m['cost_per_task'], go_name, None, limited,
+                             'Go (unlimited)', 'go-unlimited', label=go_name, eff_override=0,
+                             contributor=contributor))
         continue
     source = 'Go' if (limit and limit not in (None, float('inf'))) else 'Go (unlimited)'
     if contributor:
@@ -148,7 +168,7 @@ for m in AA['models']:
         rows.append(make_row(m, m['slug'], m['cost_per_task'], None, None, None, 'AA provider', 'aa-standard'))
         rows.append(make_row(m, m['slug'] + '-contributor', m['cost_per_task'] * CONTRIBUTOR_RATIO,
                              go_name, limit, limited, source, 'go-contributor',
-                             label=m['name'] + ' · Contributor'))
+                             label=m['name'] + ' · Contributor', contributor=True))
     else:
         rows.append(make_row(m, m['slug'], m['cost_per_task'], go_name, limit, limited, source, 'go-standard'))
 
@@ -211,7 +231,7 @@ for r in rows:
         # The allowed run matches the same Go model in the loop above and already has its own
         # Go row(s). This run is not sold by Go: drop its extra Go row (Contributor / free twin),
         # or, when it is the plain row, keep it as AA-provider data only.
-        if r['pricing_mode'] in ('go-contributor', 'go-free'):
+        if r['pricing_mode'] in ('go-contributor', 'go-unlimited'):
             r['_drop'] = True
         else:
             r.update(go_model=None, go_monthly_limit=None, go_limited_regions=None,
