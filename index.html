@@ -83,8 +83,6 @@
   .panel-head{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:12px}
   .panel-head h2{margin:0}
   .switch-row{display:flex;gap:var(--gap);flex-wrap:wrap;align-items:center}
-  .zoom-btns{display:inline-flex;gap:4px;align-items:center;flex-wrap:wrap}
-  .zoom-hint{display:none;font-family:var(--mono);font-size:10px;color:var(--faint)}
   .table-tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
   .search{position:relative;display:inline-flex;align-items:center}
   .search input{width:190px;padding:5px 24px 5px 9px;font-family:var(--mono);font-size:11px;letter-spacing:.02em;color:var(--text);background:transparent;border:0;border-radius:4px;box-shadow:inset 0 0 0 1px var(--border);outline:none;-webkit-appearance:none;appearance:none}
@@ -112,7 +110,7 @@
   .shape{display:inline-block;width:6px;height:6px;margin-right:6px;vertical-align:1px;flex:0 0 auto}
   .shape-square{background:var(--muted);box-shadow:0 0 0 1px var(--text)}
   .shape-circle{border-radius:50%;background:var(--muted)}
-  @media (max-width:520px){.switch.hero{width:100%}.switch.compact .switch-opt{width:104px;padding:6px 8px;font-size:11px}.switch.labels .switch-opt{width:72px}.chart-wrap{height:clamp(440px,58vh,560px)}.go-chart{height:clamp(360px,52vh,480px)}body.labels-all #mainChartWrap{height:clamp(560px,72vh,760px)}.zoom-hint{display:inline}}
+  @media (max-width:520px){.switch.hero{width:100%}.switch.compact .switch-opt{width:104px;padding:6px 8px;font-size:11px}.switch.labels .switch-opt{width:72px}.chart-wrap{height:clamp(440px,58vh,560px)}.go-chart{height:clamp(360px,52vh,480px)}body.labels-all #mainChartWrap{height:clamp(560px,72vh,760px)}}
   .table-wrap{overflow-x:auto}
   @media (prefers-reduced-motion:reduce){.switch-thumb{transition:none}}
   table{width:100%;border-collapse:collapse;font-size:12px}
@@ -225,8 +223,6 @@
     .switch.hero .switch-opt{flex:1 1 0;width:auto;min-height:44px;padding:10px 8px;font-size:13px}
     .switch.zdr .switch-opt{min-height:28px;display:inline-flex;align-items:center}
     .act{min-height:34px;padding:6px 12px;font-size:11px}
-    .zoom-btns{gap:6px}
-    .zoom-btns .act{min-width:40px}
     .chip{min-height:34px;padding:7px 11px;font-size:11px}
     .reason-chips{gap:6px;margin-top:5px}
     .reason-chips .chip{min-height:32px;padding:6px 10px;font-size:11px}
@@ -274,7 +270,6 @@
     .calc{margin-bottom:12px}
   }
   @media (max-width:520px){
-    .zoom-hint{display:inline-flex;align-items:center;min-height:34px}
     /* small-viewport units: the chart keeps its size when the mobile URL bar slides away */
     @supports (height:1svh){
       .chart-wrap{height:clamp(420px,56svh,540px)}
@@ -334,12 +329,6 @@
           <span class="switch-thumb" aria-hidden="true"></span>
           <button id="priceGo" class="switch-opt on" data-opt>Go price</button>
           <button id="priceOriginal" class="switch-opt" data-opt>Original price</button>
-        </div>
-        <div class="zoom-btns">
-          <button class="act" id="zoomOut" type="button" title="Zoom out">−</button>
-          <button class="act" id="zoomIn" type="button" title="Zoom in">+</button>
-          <button class="act" id="zoomReset" type="button" title="Reset zoom">Reset</button>
-          <span class="zoom-hint">Pinch to zoom</span>
         </div>
       </div>
     </div>
@@ -421,12 +410,6 @@
       <h2 id="goTitle">Per 1M tokens · Go workload calculator</h2>
       <div class="switch-row">
         <span class="switch-name">Go $10</span>
-        <div class="zoom-btns">
-          <button class="act" id="goZoomOut" type="button" title="Zoom out">−</button>
-          <button class="act" id="goZoomIn" type="button" title="Zoom in">+</button>
-          <button class="act" id="goZoomReset" type="button" title="Reset zoom">Reset</button>
-          <span class="zoom-hint">Pinch to zoom</span>
-        </div>
       </div>
     </div>
     <div class="calc">
@@ -1113,20 +1096,6 @@ async function init(){
   };
   document.getElementById('priceGo').addEventListener('click', ()=>setPrice('go'));
   document.getElementById('priceOriginal').addEventListener('click', ()=>setPrice('original'));
-  const zoomBy = f => {
-    if(!window._chart) return;
-    window._chart.zoom(f);
-    labelEpoch++;
-    window._chart.update('none');
-  };
-  document.getElementById('zoomIn').addEventListener('click', ()=>zoomBy(1.5));
-  document.getElementById('zoomOut').addEventListener('click', ()=>zoomBy(1/1.5));
-  document.getElementById('zoomReset').addEventListener('click', ()=>{
-    if(!window._chart) return;
-    window._chart.resetZoom();
-    labelEpoch++;
-    window._chart.update('none');
-  });
   const labelSwitch = document.getElementById('labelSwitch');
   const setLabels = mode => {
     labelMode = mode;
@@ -2181,13 +2150,6 @@ function initGoCosts(){
     if(e.target.closest('[data-clear-go-search]')) clearGoSearch();
   });
   el('goRefresh').addEventListener('click', ()=>loadGoCosts(true));
-  const goZoom = f => { if(!goChart) return; goChart.zoom(f); goLabelEpoch++; goChart.update('none'); };
-  el('goZoomIn').addEventListener('click', ()=>goZoom(1.5));
-  el('goZoomOut').addEventListener('click', ()=>goZoom(1/1.5));
-  el('goZoomReset').addEventListener('click', ()=>{
-    if(!goChart) return;
-    goChart.resetZoom(); goLabelEpoch++; goChart.update('none');
-  });
   const goLabelSwitch = el('goLabelSwitch');
   const setGoLabels = mode => {
     goLabelMode = mode;
