@@ -1,8 +1,8 @@
 {
   "intelligence_index_version": 5,
   "plan_price": 10.0,
-  "snapshot_date": "2026-11-30",
-  "aa_snapshot_date": "2026-11-30",
+  "snapshot_date": "2026-12-02",
+  "aa_snapshot_date": "2026-12-02",
   "build_date": "2026-12-01",
   "rows": [
     {
@@ -22,7 +22,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 231.63,
+      "median_output_tokens_per_second": 222.09,
       "release_date": "2026-05-20"
     },
     {
@@ -42,7 +42,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 173.51,
+      "median_output_tokens_per_second": 187.82,
       "release_date": "2026-09-03"
     },
     {
@@ -62,18 +62,18 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 299.69,
+      "median_output_tokens_per_second": 316,
       "release_date": "2026-06-09"
     },
     {
       "name": "Beam 1.0",
-      "label": "Beam Free",
+      "label": "Beam New",
       "slug": "reflection-beam-go-unlimited",
       "intelligence_index": 17.7,
       "aa_cost_per_task": 0.2844,
       "aa_cost_per_task_standard": 0.2844,
       "aa_cost_per_task_used": 0.2844,
-      "go_model": "Beam Free",
+      "go_model": "Beam New",
       "go_monthly_limit": null,
       "go_limited_regions": true,
       "go_effective_cost_per_task": 0,
@@ -82,8 +82,9 @@
       "monthly_task_capacity": null,
       "cost_source": "Go (unlimited)",
       "pricing_mode": "go-unlimited",
-      "median_output_tokens_per_second": 411.94,
-      "release_date": "2026-10-16"
+      "median_output_tokens_per_second": 413.07,
+      "release_date": "2026-10-16",
+      "go_contributor": true
     },
     {
       "name": "GPT-6 Luna (Low)",
@@ -102,7 +103,7 @@
       "monthly_task_capacity": 2941.176470588235,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 150.4,
+      "median_output_tokens_per_second": 144.61,
       "release_date": "2026-09-22"
     },
     {
@@ -122,7 +123,7 @@
       "monthly_task_capacity": 473.8179154198573,
       "cost_source": "Go",
       "pricing_mode": "go-contributor",
-      "median_output_tokens_per_second": 155.76,
+      "median_output_tokens_per_second": 149.27,
       "release_date": "2026-09-02",
       "go_contributor": true,
       "score_upper_bound": true,
@@ -146,7 +147,7 @@
       "monthly_task_capacity": 438.4042086804033,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 183.66,
+      "median_output_tokens_per_second": 163.15,
       "release_date": "2026-10-17",
       "deepseek_variant": "off-peak"
     },
@@ -167,7 +168,7 @@
       "monthly_task_capacity": 466.9260700389105,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 40.47,
+      "median_output_tokens_per_second": 38.56,
       "release_date": "2026-09-21"
     },
     {
@@ -187,7 +188,7 @@
       "monthly_task_capacity": 332.1707357581797,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 188.03,
+      "median_output_tokens_per_second": 162.88,
       "release_date": "2026-10-17",
       "deepseek_variant": "off-peak"
     },
@@ -208,7 +209,7 @@
       "monthly_task_capacity": 470.1457451810061,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 187.42,
+      "median_output_tokens_per_second": 162.14,
       "release_date": "2026-10-17",
       "deepseek_variant": "off-peak"
     },
@@ -229,7 +230,7 @@
       "monthly_task_capacity": 355.45023696682466,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 142.95,
+      "median_output_tokens_per_second": 143.51,
       "release_date": "2026-09-22"
     },
     {
@@ -249,7 +250,7 @@
       "monthly_task_capacity": 342.4657534246576,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 151.73,
+      "median_output_tokens_per_second": 167.66,
       "release_date": "2026-10-07"
     },
     {
@@ -269,7 +270,7 @@
       "monthly_task_capacity": 219.20210434020166,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 183.66,
+      "median_output_tokens_per_second": 163.15,
       "release_date": "2026-10-17",
       "deepseek_variant": "peak"
     },
@@ -290,7 +291,7 @@
       "monthly_task_capacity": 166.08536787908986,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 188.03,
+      "median_output_tokens_per_second": 162.88,
       "release_date": "2026-10-17",
       "deepseek_variant": "peak"
     },
@@ -311,7 +312,7 @@
       "monthly_task_capacity": 205.76131687242795,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 151.96,
+      "median_output_tokens_per_second": 148.51,
       "release_date": "2026-09-22"
     },
     {
@@ -331,7 +332,7 @@
       "monthly_task_capacity": 235.07287259050304,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 187.42,
+      "median_output_tokens_per_second": 162.14,
       "release_date": "2026-10-17",
       "deepseek_variant": "peak"
     },
@@ -352,7 +353,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 90.51,
+      "median_output_tokens_per_second": 69.71,
       "release_date": "2026-10-26"
     },
     {
@@ -372,7 +373,7 @@
       "monthly_task_capacity": 163.3986928104575,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 160.96,
+      "median_output_tokens_per_second": 165.81,
       "release_date": "2026-10-07"
     },
     {
@@ -392,7 +393,7 @@
       "monthly_task_capacity": 144.09221902017293,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 154.62,
+      "median_output_tokens_per_second": 145.51,
       "release_date": "2026-09-22"
     },
     {
@@ -412,7 +413,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 463.06,
+      "median_output_tokens_per_second": 471.94,
       "release_date": "2026-11-09"
     },
     {
@@ -432,7 +433,7 @@
       "monthly_task_capacity": 126.9921899803162,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 85.35,
+      "median_output_tokens_per_second": 96.92,
       "release_date": "2026-08-18"
     },
     {
@@ -452,7 +453,7 @@
       "monthly_task_capacity": 102.86302074404252,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 64.11,
+      "median_output_tokens_per_second": 63.35,
       "release_date": "2026-08-26"
     },
     {
@@ -472,7 +473,7 @@
       "monthly_task_capacity": 94.57755359394704,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 171.86,
+      "median_output_tokens_per_second": 175.17,
       "release_date": "2026-10-07"
     },
     {
@@ -492,7 +493,7 @@
       "monthly_task_capacity": 98.6842105263158,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 167.55,
+      "median_output_tokens_per_second": 141.43,
       "release_date": "2026-09-22"
     },
     {
@@ -512,7 +513,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 501.88,
+      "median_output_tokens_per_second": 536.88,
       "release_date": "2026-11-09"
     },
     {
@@ -532,7 +533,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 76.52,
+      "median_output_tokens_per_second": 67.67,
       "release_date": "2026-10-26"
     },
     {
@@ -552,7 +553,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 66.8,
+      "median_output_tokens_per_second": 56.05,
       "release_date": "2026-11-17"
     },
     {
@@ -572,7 +573,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 53.85,
+      "median_output_tokens_per_second": 50.62,
       "release_date": "2026-09-29"
     },
     {
@@ -592,7 +593,7 @@
       "monthly_task_capacity": 60.38647342995169,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 179.57,
+      "median_output_tokens_per_second": 183.37,
       "release_date": "2026-10-07"
     },
     {
@@ -603,7 +604,7 @@
       "aa_cost_per_task": 1.0311,
       "aa_cost_per_task_standard": 1.0311,
       "aa_cost_per_task_used": 1.0311,
-      "go_model": "Hy4 New",
+      "go_model": "Hy4",
       "go_monthly_limit": 60.0,
       "go_limited_regions": false,
       "go_effective_cost_per_task": 0.17184999999999997,
@@ -612,7 +613,7 @@
       "monthly_task_capacity": 58.19028222286879,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 107.83,
+      "median_output_tokens_per_second": 106.85,
       "release_date": "2026-11-03"
     },
     {
@@ -632,7 +633,7 @@
       "monthly_task_capacity": 210.08403361344537,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 149.8,
+      "median_output_tokens_per_second": 138.5,
       "release_date": "2026-09-22"
     },
     {
@@ -652,7 +653,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 163.27,
+      "median_output_tokens_per_second": 163.5,
       "release_date": "2026-10-07"
     },
     {
@@ -672,7 +673,7 @@
       "monthly_task_capacity": 58.320373250388805,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 44.15,
+      "median_output_tokens_per_second": 42.89,
       "release_date": "2026-09-21"
     },
     {
@@ -692,7 +693,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 78.13,
+      "median_output_tokens_per_second": 79.89,
       "release_date": "2026-10-26"
     },
     {
@@ -712,7 +713,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 188.02,
+      "median_output_tokens_per_second": 193.32,
       "release_date": "2026-07-30"
     },
     {
@@ -732,7 +733,7 @@
       "monthly_task_capacity": 52.48425472358293,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 87.76,
+      "median_output_tokens_per_second": 84.86,
       "release_date": "2026-08-26"
     },
     {
@@ -752,7 +753,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 82.1,
+      "median_output_tokens_per_second": 71.5,
       "release_date": "2026-10-26"
     },
     {
@@ -772,7 +773,7 @@
       "monthly_task_capacity": 36.49635036496351,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 238.24,
+      "median_output_tokens_per_second": 233.91,
       "release_date": "2026-10-07"
     },
     {
@@ -792,7 +793,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 68.14,
+      "median_output_tokens_per_second": 64.88,
       "release_date": "2026-11-17"
     },
     {
@@ -812,7 +813,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 59.78,
+      "median_output_tokens_per_second": 49.2,
       "release_date": "2026-09-29"
     },
     {
@@ -832,7 +833,7 @@
       "monthly_task_capacity": 39.925738127083626,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 85.63,
+      "median_output_tokens_per_second": 88.41,
       "release_date": "2026-08-18"
     },
     {
@@ -852,7 +853,7 @@
       "monthly_task_capacity": 40.65040650406504,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 134.74,
+      "median_output_tokens_per_second": 119.02,
       "release_date": "2026-10-19"
     },
     {
@@ -872,7 +873,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 83.52,
+      "median_output_tokens_per_second": 74.73,
       "release_date": "2026-10-26"
     },
     {
@@ -892,7 +893,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 179.31,
+      "median_output_tokens_per_second": 161.59,
       "release_date": "2026-03-16"
     },
     {
@@ -912,7 +913,7 @@
       "monthly_task_capacity": 45.27618472683369,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 120.78,
+      "median_output_tokens_per_second": 118.51,
       "release_date": "2026-07-09"
     },
     {
@@ -932,7 +933,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 68.32,
+      "median_output_tokens_per_second": 64.86,
       "release_date": "2026-11-17"
     },
     {
@@ -952,7 +953,7 @@
       "monthly_task_capacity": 46.47560030983734,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 114.65,
+      "median_output_tokens_per_second": 85.38,
       "release_date": "2026-06-01"
     },
     {
@@ -972,7 +973,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 75.12,
+      "median_output_tokens_per_second": 64.67,
       "release_date": "2026-11-17"
     },
     {
@@ -992,8 +993,28 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 58.14,
+      "median_output_tokens_per_second": 52.02,
       "release_date": "2026-09-29"
+    },
+    {
+      "name": "Kimi K3.1 Pro",
+      "label": "Kimi K3.1 Pro",
+      "slug": "kimi-k3-1-pro",
+      "intelligence_index": 46.6,
+      "aa_cost_per_task": 3.6812,
+      "aa_cost_per_task_standard": 3.6812,
+      "aa_cost_per_task_used": 3.6812,
+      "go_model": "Kimi K3.1 Pro",
+      "go_monthly_limit": 60.0,
+      "go_limited_regions": false,
+      "go_effective_cost_per_task": 0.6135333333333333,
+      "cost_per_intelligence_point": 0.013165951359084405,
+      "intelligence_per_dollar": 75.95349342605674,
+      "monthly_task_capacity": 16.299032924046507,
+      "cost_source": "Go",
+      "pricing_mode": "go-standard",
+      "median_output_tokens_per_second": 29.64,
+      "release_date": "2026-10-23"
     },
     {
       "name": "DeepSeek V4 Pro 0813 (High)",
@@ -1012,7 +1033,7 @@
       "monthly_task_capacity": 35.35651149086623,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 83.67,
+      "median_output_tokens_per_second": 75.29,
       "release_date": "2026-08-13",
       "deepseek_variant": "off-peak"
     },
@@ -1033,7 +1054,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 221.92,
+      "median_output_tokens_per_second": 232.26,
       "release_date": "2026-11-12"
     },
     {
@@ -1053,7 +1074,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 35.94,
+      "median_output_tokens_per_second": 31.74,
       "release_date": "2026-11-17"
     },
     {
@@ -1073,7 +1094,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 66,
+      "median_output_tokens_per_second": 58.53,
       "release_date": "2026-09-29"
     },
     {
@@ -1093,7 +1114,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 192.49,
+      "median_output_tokens_per_second": 194.02,
       "release_date": "2026-07-30"
     },
     {
@@ -1113,7 +1134,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 411.94,
+      "median_output_tokens_per_second": 413.07,
       "release_date": "2026-10-16"
     },
     {
@@ -1133,7 +1154,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 85.86,
+      "median_output_tokens_per_second": 74.07,
       "release_date": "2026-11-17"
     },
     {
@@ -1153,7 +1174,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 101.53,
+      "median_output_tokens_per_second": 102.77,
       "release_date": "2026-10-26"
     },
     {
@@ -1173,7 +1194,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 179.17,
+      "median_output_tokens_per_second": 177.79,
       "release_date": "2026-11-07"
     },
     {
@@ -1193,7 +1214,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 213.35,
+      "median_output_tokens_per_second": 213.61,
       "release_date": "2026-11-12"
     },
     {
@@ -1213,7 +1234,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 96.33,
+      "median_output_tokens_per_second": 105.01,
       "release_date": "2026-09-28"
     },
     {
@@ -1233,7 +1254,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 119.54,
+      "median_output_tokens_per_second": 118.35,
       "release_date": "2026-11-18"
     },
     {
@@ -1253,7 +1274,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 67.33,
+      "median_output_tokens_per_second": 64.37,
       "release_date": "2026-09-29"
     },
     {
@@ -1273,7 +1294,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 96.49,
+      "median_output_tokens_per_second": 96.87,
       "release_date": "2026-08-10"
     },
     {
@@ -1293,7 +1314,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 96.3,
+      "median_output_tokens_per_second": 107.92,
       "release_date": "2026-09-28"
     },
     {
@@ -1313,7 +1334,7 @@
       "monthly_task_capacity": 16.95777513990165,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 82.26,
+      "median_output_tokens_per_second": 69.63,
       "release_date": "2026-08-13",
       "deepseek_variant": "off-peak"
     },
@@ -1334,7 +1355,7 @@
       "monthly_task_capacity": 30.706243602865918,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 86.63,
+      "median_output_tokens_per_second": 73.09,
       "release_date": "2026-08-13",
       "deepseek_variant": "off-peak"
     },
@@ -1355,7 +1376,7 @@
       "monthly_task_capacity": 17.678255745433116,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 83.67,
+      "median_output_tokens_per_second": 75.29,
       "release_date": "2026-08-13",
       "deepseek_variant": "peak"
     },
@@ -1376,7 +1397,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 76.46,
+      "median_output_tokens_per_second": 79.88,
       "release_date": "2026-09-22"
     },
     {
@@ -1396,7 +1417,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 35.29,
+      "median_output_tokens_per_second": 33.21,
       "release_date": "2026-11-17"
     },
     {
@@ -1416,7 +1437,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 428.54,
+      "median_output_tokens_per_second": 425.32,
       "release_date": "2026-10-27"
     },
     {
@@ -1436,7 +1457,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 127.15,
+      "median_output_tokens_per_second": 120.39,
       "release_date": "2026-11-20"
     },
     {
@@ -1456,7 +1477,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 53.8,
+      "median_output_tokens_per_second": 47.66,
       "release_date": "2026-09-03"
     },
     {
@@ -1476,7 +1497,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 322.86,
+      "median_output_tokens_per_second": 336.27,
       "release_date": "2026-03-03"
     },
     {
@@ -1496,7 +1517,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 37.24,
+      "median_output_tokens_per_second": 37.05,
       "release_date": "2026-11-17"
     },
     {
@@ -1516,7 +1537,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 114.81,
+      "median_output_tokens_per_second": 119.12,
       "release_date": "2026-11-18"
     },
     {
@@ -1536,7 +1557,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 249.4,
+      "median_output_tokens_per_second": 257.63,
       "release_date": "2026-11-23"
     },
     {
@@ -1556,8 +1577,28 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 199.63,
+      "median_output_tokens_per_second": 220.31,
       "release_date": "2026-11-12"
+    },
+    {
+      "name": "Nemotron 3.5 Super VL",
+      "label": "Nemotron 3.5 Super VL",
+      "slug": "nemotron-3-5-super-vl",
+      "intelligence_index": 13.6,
+      "aa_cost_per_task": 0.5088,
+      "aa_cost_per_task_standard": 0.5088,
+      "aa_cost_per_task_used": 0.5088,
+      "go_model": null,
+      "go_monthly_limit": null,
+      "go_limited_regions": null,
+      "go_effective_cost_per_task": 0.5088,
+      "cost_per_intelligence_point": 0.03741176470588235,
+      "intelligence_per_dollar": 26.729559748427672,
+      "monthly_task_capacity": null,
+      "cost_source": "AA provider",
+      "pricing_mode": "aa-standard",
+      "median_output_tokens_per_second": 443.32,
+      "release_date": "2026-10-15"
     },
     {
       "name": "Inkling 2 Small",
@@ -1576,8 +1617,28 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 103.36,
+      "median_output_tokens_per_second": 91.84,
       "release_date": "2026-11-05"
+    },
+    {
+      "name": "Gemma 4 26B A4B (Reasoning)",
+      "label": "Gemma 4 26B A4B (Reasoning)",
+      "slug": "gemma-4-26b-a4b",
+      "intelligence_index": 4,
+      "aa_cost_per_task": 0.1576,
+      "aa_cost_per_task_standard": 0.1576,
+      "aa_cost_per_task_used": 0.1576,
+      "go_model": null,
+      "go_monthly_limit": null,
+      "go_limited_regions": null,
+      "go_effective_cost_per_task": 0.1576,
+      "cost_per_intelligence_point": 0.0394,
+      "intelligence_per_dollar": 25.38071065989848,
+      "monthly_task_capacity": null,
+      "cost_source": "AA provider",
+      "pricing_mode": "aa-standard",
+      "median_output_tokens_per_second": 113.75,
+      "release_date": "2026-04-02"
     },
     {
       "name": "Claude Sonnet 5.5 (High, Default Fallback)",
@@ -1596,28 +1657,8 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 99.25,
+      "median_output_tokens_per_second": 108.25,
       "release_date": "2026-09-28"
-    },
-    {
-      "name": "Nemotron 3.5 Super VL",
-      "label": "Nemotron 3.5 Super VL",
-      "slug": "nemotron-3-5-super-vl",
-      "intelligence_index": 13.6,
-      "aa_cost_per_task": 0.5453,
-      "aa_cost_per_task_standard": 0.5453,
-      "aa_cost_per_task_used": 0.5453,
-      "go_model": null,
-      "go_monthly_limit": null,
-      "go_limited_regions": null,
-      "go_effective_cost_per_task": 0.5453,
-      "cost_per_intelligence_point": 0.04009558823529412,
-      "intelligence_per_dollar": 24.94039977993765,
-      "monthly_task_capacity": null,
-      "cost_source": "AA provider",
-      "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 409.95,
-      "release_date": "2026-10-15"
     },
     {
       "name": "GPT-6.2 Astra (Xhigh)",
@@ -1636,7 +1677,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 37.91,
+      "median_output_tokens_per_second": 34.76,
       "release_date": "2026-11-17"
     },
     {
@@ -1647,7 +1688,7 @@
       "aa_cost_per_task": 2.5331,
       "aa_cost_per_task_standard": 2.5331,
       "aa_cost_per_task_used": 2.5331,
-      "go_model": "Step 5 Preview",
+      "go_model": "Step 5 New",
       "go_monthly_limit": 15.0,
       "go_limited_regions": false,
       "go_effective_cost_per_task": 1.6887333333333334,
@@ -1656,7 +1697,7 @@
       "monthly_task_capacity": 5.921598041924914,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 93.39,
+      "median_output_tokens_per_second": 129.97,
       "release_date": "2026-11-30"
     },
     {
@@ -1676,8 +1717,28 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 364.02,
+      "median_output_tokens_per_second": 363.64,
       "release_date": "2026-08-11"
+    },
+    {
+      "name": "Amazon Ergo",
+      "label": "Amazon Ergo",
+      "slug": "amazon-ergo",
+      "intelligence_index": 37.9,
+      "aa_cost_per_task": 1.651,
+      "aa_cost_per_task_standard": 1.651,
+      "aa_cost_per_task_used": 1.651,
+      "go_model": null,
+      "go_monthly_limit": null,
+      "go_limited_regions": null,
+      "go_effective_cost_per_task": 1.651,
+      "cost_per_intelligence_point": 0.04356200527704486,
+      "intelligence_per_dollar": 22.955784373107207,
+      "monthly_task_capacity": null,
+      "cost_source": "AA provider",
+      "pricing_mode": "aa-standard",
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-01"
     },
     {
       "name": "Gemini 4 Argon (High)",
@@ -1696,28 +1757,8 @@
       "monthly_task_capacity": 4.248328990597032,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 99.99,
+      "median_output_tokens_per_second": 107.5,
       "release_date": "2026-09-30"
-    },
-    {
-      "name": "Gemma 4 26B A4B (Reasoning)",
-      "label": "Gemma 4 26B A4B (Reasoning)",
-      "slug": "gemma-4-26b-a4b",
-      "intelligence_index": 4,
-      "aa_cost_per_task": 0.1927,
-      "aa_cost_per_task_standard": 0.1927,
-      "aa_cost_per_task_used": 0.1927,
-      "go_model": null,
-      "go_monthly_limit": null,
-      "go_limited_regions": null,
-      "go_effective_cost_per_task": 0.1927,
-      "cost_per_intelligence_point": 0.048175,
-      "intelligence_per_dollar": 20.757654385054487,
-      "monthly_task_capacity": null,
-      "cost_source": "AA provider",
-      "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 112.61,
-      "release_date": "2026-04-02"
     },
     {
       "name": "Claude Opus 5.5 (Medium, Default Fallback)",
@@ -1736,7 +1777,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 76.53,
+      "median_output_tokens_per_second": 80.08,
       "release_date": "2026-09-22"
     },
     {
@@ -1747,7 +1788,7 @@
       "aa_cost_per_task": 3.2681,
       "aa_cost_per_task_standard": 3.2681,
       "aa_cost_per_task_used": 3.2681,
-      "go_model": "Qwen4 Max New",
+      "go_model": "Qwen4 Max",
       "go_monthly_limit": 15.0,
       "go_limited_regions": false,
       "go_effective_cost_per_task": 2.178733333333333,
@@ -1756,7 +1797,7 @@
       "monthly_task_capacity": 4.589822832838653,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 89.44,
+      "median_output_tokens_per_second": 90.86,
       "release_date": "2026-11-16"
     },
     {
@@ -1776,7 +1817,7 @@
       "monthly_task_capacity": 8.478887569950825,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 82.26,
+      "median_output_tokens_per_second": 69.63,
       "release_date": "2026-08-13",
       "deepseek_variant": "peak"
     },
@@ -1797,29 +1838,9 @@
       "monthly_task_capacity": 15.353121801432959,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 86.63,
+      "median_output_tokens_per_second": 73.09,
       "release_date": "2026-08-13",
       "deepseek_variant": "peak"
-    },
-    {
-      "name": "Kimi K3.1 Pro",
-      "label": "Kimi K3.1 Pro",
-      "slug": "kimi-k3-1-pro",
-      "intelligence_index": 46.6,
-      "aa_cost_per_task": 3.6812,
-      "aa_cost_per_task_standard": 3.6812,
-      "aa_cost_per_task_used": 3.6812,
-      "go_model": "Kimi K3.1 Pro",
-      "go_monthly_limit": 15.0,
-      "go_limited_regions": false,
-      "go_effective_cost_per_task": 2.454133333333333,
-      "cost_per_intelligence_point": 0.05266380543633762,
-      "intelligence_per_dollar": 18.988373356514185,
-      "monthly_task_capacity": 4.074758231011627,
-      "cost_source": "Go",
-      "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 31.63,
-      "release_date": "2026-10-23"
     },
     {
       "name": "GPT-6 Astra (Medium)",
@@ -1838,7 +1859,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 50.87,
+      "median_output_tokens_per_second": 46.15,
       "release_date": "2026-09-03"
     },
     {
@@ -1858,7 +1879,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 178.91,
+      "median_output_tokens_per_second": 174.78,
       "release_date": "2026-08-30"
     },
     {
@@ -1878,7 +1899,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 157.01,
+      "median_output_tokens_per_second": 156.39,
       "release_date": "2026-09-22"
     },
     {
@@ -1898,7 +1919,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 149.6,
+      "median_output_tokens_per_second": 146.76,
       "release_date": "2026-07-15"
     },
     {
@@ -1918,7 +1939,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 75.25,
+      "median_output_tokens_per_second": 78.69,
       "release_date": "2026-11-09"
     },
     {
@@ -1938,7 +1959,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 225.61,
+      "median_output_tokens_per_second": 227.89,
       "release_date": "2026-11-12"
     },
     {
@@ -1958,7 +1979,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 56.52,
+      "median_output_tokens_per_second": 53.29,
       "release_date": "2026-09-03"
     },
     {
@@ -1978,7 +1999,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 410.46,
+      "median_output_tokens_per_second": 439.93,
       "release_date": "2026-07-21"
     },
     {
@@ -1998,7 +2019,7 @@
       "monthly_task_capacity": 3.4765679321373937,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 101.01,
+      "median_output_tokens_per_second": 102.47,
       "release_date": "2026-09-30"
     },
     {
@@ -2018,7 +2039,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 93.64,
+      "median_output_tokens_per_second": 91.72,
       "release_date": "2026-10-29"
     },
     {
@@ -2038,7 +2059,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 115.81,
+      "median_output_tokens_per_second": 117.13,
       "release_date": "2026-11-18"
     },
     {
@@ -2058,7 +2079,7 @@
       "monthly_task_capacity": 5.133118883033331,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 70.77,
+      "median_output_tokens_per_second": 78.43,
       "release_date": "2026-09-21"
     },
     {
@@ -2078,7 +2099,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 53.29,
+      "median_output_tokens_per_second": 51.51,
       "release_date": "2026-11-17"
     },
     {
@@ -2098,7 +2119,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 155.76,
+      "median_output_tokens_per_second": 149.27,
       "release_date": "2026-09-02"
     },
     {
@@ -2118,7 +2139,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 58.93,
+      "median_output_tokens_per_second": 51.94,
       "release_date": "2026-09-03"
     },
     {
@@ -2138,7 +2159,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 77.77,
+      "median_output_tokens_per_second": 81.13,
       "release_date": "2026-09-22"
     },
     {
@@ -2158,7 +2179,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 75.82,
+      "median_output_tokens_per_second": 78.5,
       "release_date": "2026-11-09"
     },
     {
@@ -2178,7 +2199,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 241.51,
+      "median_output_tokens_per_second": 207.51,
       "release_date": "2026-10-15"
     },
     {
@@ -2198,7 +2219,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 86.89,
+      "median_output_tokens_per_second": 92.87,
       "release_date": "2025-10-15"
     },
     {
@@ -2218,7 +2239,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 429.84,
+      "median_output_tokens_per_second": 432.18,
       "release_date": "2026-10-27"
     },
     {
@@ -2238,7 +2259,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 90.72,
+      "median_output_tokens_per_second": 85.13,
       "release_date": "2026-10-29"
     },
     {
@@ -2258,7 +2279,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 105.5,
+      "median_output_tokens_per_second": 110.22,
       "release_date": "2026-09-28"
     },
     {
@@ -2278,7 +2299,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 110.78,
+      "median_output_tokens_per_second": 114.01,
       "release_date": "2026-09-02"
     },
     {
@@ -2298,7 +2319,7 @@
       "monthly_task_capacity": 6.332320162107397,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 45.47,
+      "median_output_tokens_per_second": 44.82,
       "release_date": "2026-07-16"
     },
     {
@@ -2318,7 +2339,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 252.55,
+      "median_output_tokens_per_second": 248.18,
       "release_date": "2025-08-05"
     },
     {
@@ -2329,7 +2350,7 @@
       "aa_cost_per_task": 3.9376,
       "aa_cost_per_task_standard": 3.9376,
       "aa_cost_per_task_used": 3.9376,
-      "go_model": "Step 5 Preview",
+      "go_model": "Step 5 New",
       "go_monthly_limit": 15.0,
       "go_limited_regions": false,
       "go_effective_cost_per_task": 2.6250666666666667,
@@ -2338,7 +2359,7 @@
       "monthly_task_capacity": 3.8094270621698496,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 109.75,
+      "median_output_tokens_per_second": 134.7,
       "release_date": "2026-09-18"
     },
     {
@@ -2358,7 +2379,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 131.85,
+      "median_output_tokens_per_second": 88.83,
       "release_date": "2026-08-06"
     },
     {
@@ -2378,7 +2399,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 109.04,
+      "median_output_tokens_per_second": 114.89,
       "release_date": "2026-09-02"
     },
     {
@@ -2398,7 +2419,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 123.39,
+      "median_output_tokens_per_second": 119.68,
       "release_date": "2026-11-18"
     },
     {
@@ -2418,7 +2439,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 81.56,
+      "median_output_tokens_per_second": 84.24,
       "release_date": "2026-09-22"
     },
     {
@@ -2458,7 +2479,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 170.6,
+      "median_output_tokens_per_second": 183.17,
       "release_date": "2026-07-15"
     },
     {
@@ -2478,7 +2499,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 73.94,
+      "median_output_tokens_per_second": 65.88,
       "release_date": "2026-09-03"
     },
     {
@@ -2498,7 +2519,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 82.31,
+      "median_output_tokens_per_second": 101.02,
       "release_date": "2026-10-12"
     },
     {
@@ -2518,7 +2539,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 71.93,
+      "median_output_tokens_per_second": 69.82,
       "release_date": "2026-10-28"
     },
     {
@@ -2538,7 +2559,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 51.45,
+      "median_output_tokens_per_second": 57.69,
       "release_date": "2026-09-01"
     },
     {
@@ -2558,7 +2579,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 117.18,
+      "median_output_tokens_per_second": 108.7,
       "release_date": "2026-07-09"
     },
     {
@@ -2578,7 +2599,7 @@
       "monthly_task_capacity": 2.425771395303707,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 79.83,
+      "median_output_tokens_per_second": 86.46,
       "release_date": "2026-09-21"
     },
     {
@@ -2598,7 +2619,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 62.4,
+      "median_output_tokens_per_second": 64.65,
       "release_date": "2026-08-14"
     },
     {
@@ -2618,7 +2639,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 51.84,
+      "median_output_tokens_per_second": 57.96,
       "release_date": "2026-09-01"
     },
     {
@@ -2638,7 +2659,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 76.27,
+      "median_output_tokens_per_second": 72.32,
       "release_date": "2026-10-28"
     },
     {
@@ -2658,7 +2679,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 69.04,
+      "median_output_tokens_per_second": 71.9,
       "release_date": "2026-10-28"
     },
     {
@@ -2678,7 +2699,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 71.96,
+      "median_output_tokens_per_second": 65.76,
       "release_date": "2026-08-14"
     },
     {
@@ -2698,7 +2719,7 @@
       "monthly_task_capacity": 1.930129318664351,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 84.92,
+      "median_output_tokens_per_second": 89.68,
       "release_date": "2026-09-21"
     },
     {
@@ -2718,7 +2739,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 77.79,
+      "median_output_tokens_per_second": 82.42,
       "release_date": "2026-11-09"
     },
     {
@@ -2738,7 +2759,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 81.85,
+      "median_output_tokens_per_second": 69.77,
       "release_date": "2026-08-12"
     },
     {
@@ -2758,7 +2779,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 82.86,
+      "median_output_tokens_per_second": 103.68,
       "release_date": "2026-10-12"
     },
     {
@@ -2778,7 +2799,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 53.78,
+      "median_output_tokens_per_second": 58.79,
       "release_date": "2026-09-01"
     },
     {
@@ -2798,7 +2819,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 95.87,
+      "median_output_tokens_per_second": 89.95,
       "release_date": "2026-10-06"
     },
     {
@@ -2818,7 +2839,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 96.57,
+      "median_output_tokens_per_second": 96.99,
       "release_date": "2026-09-22"
     },
     {
@@ -2838,7 +2859,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 66.71,
+      "median_output_tokens_per_second": 59.85,
       "release_date": "2026-08-14"
     },
     {
@@ -2858,7 +2879,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 133.28,
+      "median_output_tokens_per_second": 134.45,
       "release_date": "2026-09-28"
     },
     {
@@ -2878,7 +2899,7 @@
       "monthly_task_capacity": 1.4957371491249938,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": 40.97,
+      "median_output_tokens_per_second": 40.39,
       "release_date": "2026-09-02"
     },
     {
@@ -2898,7 +2919,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 288.34,
+      "median_output_tokens_per_second": 268.24,
       "release_date": "2026-06-04"
     },
     {
@@ -2918,7 +2939,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 60.01,
+      "median_output_tokens_per_second": 60.98,
       "release_date": "2026-09-01"
     },
     {
@@ -2938,7 +2959,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 175.84,
+      "median_output_tokens_per_second": 177.76,
       "release_date": "2026-04-29"
     },
     {
@@ -2958,7 +2979,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 82.06,
+      "median_output_tokens_per_second": 81.94,
       "release_date": "2026-11-09"
     },
     {
@@ -2978,7 +2999,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 63.59,
+      "median_output_tokens_per_second": 70.24,
       "release_date": "2026-09-01"
     },
     {
@@ -2998,7 +3019,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 51.43,
+      "median_output_tokens_per_second": 51.86,
       "release_date": "2026-07-24"
     },
     {
@@ -3018,7 +3039,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 92.53,
+      "median_output_tokens_per_second": 94.43,
       "release_date": "2026-11-09"
     },
     {
@@ -3038,7 +3059,7 @@
       "monthly_task_capacity": null,
       "cost_source": "AA provider",
       "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": 70.44,
+      "median_output_tokens_per_second": 58.31,
       "release_date": "2026-08-14"
     }
   ]
