@@ -40,7 +40,7 @@
     "limited_regions": false
   },
   "Gemini 4 Argon": {
-    "limit": 30.0,
+    "limit": 15.0,
     "contributor": false,
     "limited_regions": false
   },
