@@ -57,7 +57,66 @@ def go_value(v):
 def norm(s):
     return re.sub(r'[^a-z0-9]+','', (s or '').lower())
 
+def loose_key(name):
+    """norm() with effort and Go badges (incl. Contributor) stripped, for cross-source dedup."""
+    s = re.sub(r'\s*\([^)]*\)\s*$', '', name or '').strip()
+    while True:
+        t = re.sub(r'\s+(?:new|free|preview|contributor)\s*$', '', s, flags=re.I)
+        if t == s:
+            return norm(s)
+        s = t.strip()
+
+def endpoint_free_models():
+    """Endpoint-only free chat models missing from go.md, as unlimited Go entries.
+
+    go.md (what fetch_go.py parses into go-limits.json) lags the models endpoint: Beam,
+    Iceman and SubQ Savant are listed there with ∞, but Muse Ember 1.1 Free — endpoint
+    since 2026-12-10, price $0, go.monthly_usage null, i.e. the same unlimited signature —
+    has no row at all, so build.py classified it 'AA provider'. Supplement go-limits from
+    the endpoint snapshot fetch_go_models.py commits daily; go.md entries always win.
+    """
+    path = os.path.join(BASE, 'data', 'go-models.json')
+    if not os.path.exists(path):
+        return {}
+    data = json.load(open(path, encoding='utf-8'))
+    known = {loose_key(k) for k in GO}
+    out = {}
+    for x in data.get('data', []):
+        if x.get('type') != 'chat':
+            continue
+        go = x.get('go') or {}
+        if go.get('monthly_usage') is not None:
+            continue
+        text = ((x.get('cost') or {}).get('text') or {})
+        if (text.get('input') or {}).get('price') != 0 or (text.get('output') or {}).get('price') != 0:
+            continue
+        name = x.get('name')
+        if not name or loose_key(name) in known:
+            continue
+        out[name] = {'limit': None, 'contributor': bool(go.get('training')),
+                     'limited_regions': go.get('limited_regions')}
+        print(f'go: {name!r} not in go.md; endpoint free model -> Go (unlimited)', file=sys.stderr)
+    return out
+
+GO = {**endpoint_free_models(), **GO}
+
 go_norm = {norm(k): (k, go_value(v)) for k, v in GO.items()}
+
+# Go appends status badges to listed names ("GLM-5.4 New", "Iceman Free") while AA appends
+# the scored effort ("GLM-5.4 (Max)"), so neither name is a prefix of the other and the
+# prefix rules in match() miss models listed that way: GLM-5.4 New and MiniMax M4 New were
+# fetched into go-limits.json daily from 2026-12-04 but classified 'AA provider', hidden
+# from the default Go view. Compare on the bare base name as well — effort parenthetical
+# and trailing badge words stripped. Exact-name matching still runs first.
+def base_key(name):
+    s = re.sub(r'\s*\([^)]*\)\s*$', '', name or '').strip()
+    while True:
+        t = re.sub(r'\s+(?:new|free|preview)\s*$', '', s, flags=re.I)
+        if t == s:
+            return norm(s)
+        s = t.strip()
+
+go_base = [(base_key(k), norm(k), k, go_value(v)) for k, v in GO.items()]
 
 # AA and Go list the same model under different product names. Verified against
 # Go canonical_id reflection/beam-1.0-501b-a23b and AA slug reflection-beam.
@@ -87,21 +146,23 @@ def match(name):
     if n in go_norm:
         orig, rec = go_norm[n]
         return (n, orig, rec)
+    # bare base (badge/effort stripped): "GLM-5.4 (Max)" vs Go "GLM-5.4 New"
+    b = base_key(name)
+    for bk, gn, orig, rec in go_base:
+        if bk and bk == b:
+            return (gn, orig, rec)
     best = None
+    best_len = 0
     # Go base is prefix of AA variant
-    for gn, (orig, rec) in go_norm.items():
-        if len(gn) < 3: continue
-        if n.startswith(gn):
-            if best is None or len(gn) > len(best[0]):
+    for bk, gn, orig, rec in go_base:
+        if len(bk) < 3: continue
+        if b.startswith(bk):
+            if len(bk) > best_len:
+                best_len = len(bk)
                 best = (gn, orig, rec)
-    if best:
-        return best
-    # fallback: AA prefix of Go (specific Go variant)
-    for gn, (orig, rec) in go_norm.items():
-        if len(gn) < 3: continue
-        if gn.startswith(n):
-            if best is None or len(gn) > len(best[0]):
-                best = (gn, orig, rec)
+    # No AA-prefix-of-Go fallback: badge stripping above already makes e.g. "Step 5" an
+    # exact base match for "Step 5 New", and the prefix direction misfires on versions
+    # (AA "Muse Ember" is a prefix of Go "Muse Ember 1.1 Free" but is a different model).
     return best
 
 def make_row(m, slug, used, go_name, limit, limited, source, pricing_mode, label=None, eff_override=None,
