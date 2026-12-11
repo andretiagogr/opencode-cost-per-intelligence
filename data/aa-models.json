@@ -30,7 +30,7 @@
       "slug": "agnes-2-5-pro-theta",
       "intelligence_index": 24,
       "cost_per_task": 0.45,
-      "median_output_tokens_per_second": 186,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-07"
     },
     {
@@ -38,7 +38,7 @@
       "slug": "amazon-ergo",
       "intelligence_index": 38,
       "cost_per_task": 1.67,
-      "median_output_tokens_per_second": 433,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-12-01"
     },
     {
@@ -62,7 +62,7 @@
       "slug": "apodex-1-1",
       "intelligence_index": 14,
       "cost_per_task": 0.76,
-      "median_output_tokens_per_second": 177,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-30"
     },
     {
@@ -102,7 +102,7 @@
       "slug": "celeris-1",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 1462,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-24"
     },
     {
@@ -206,7 +206,7 @@
       "slug": "claude-4-5-haiku",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 80,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-10-15"
     },
     {
@@ -214,7 +214,7 @@
       "slug": "claude-4-5-haiku-reasoning",
       "intelligence_index": 7,
       "cost_per_task": 0.53,
-      "median_output_tokens_per_second": 85,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-10-15"
     },
     {
@@ -222,7 +222,7 @@
       "slug": "claude-4-5-sonnet",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 60,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-09-29"
     },
     {
@@ -230,7 +230,7 @@
       "slug": "claude-4-5-sonnet-thinking",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 63,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-09-29"
     },
     {
@@ -270,7 +270,7 @@
       "slug": "claude-fable-5",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 65,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-06-09"
     },
     {
@@ -278,7 +278,7 @@
       "slug": "claude-fable-5-1",
       "intelligence_index": 49,
       "cost_per_task": 12.99,
-      "median_output_tokens_per_second": 68,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-01"
     },
     {
@@ -286,7 +286,7 @@
       "slug": "claude-fable-5-1-high",
       "intelligence_index": 47,
       "cost_per_task": 7.54,
-      "median_output_tokens_per_second": 56,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-01"
     },
     {
@@ -294,7 +294,7 @@
       "slug": "claude-fable-5-1-low",
       "intelligence_index": 39,
       "cost_per_task": 4.47,
-      "median_output_tokens_per_second": 55,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-01"
     },
     {
@@ -302,7 +302,7 @@
       "slug": "claude-fable-5-1-medium",
       "intelligence_index": 43,
       "cost_per_task": 5.56,
-      "median_output_tokens_per_second": 56,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-01"
     },
     {
@@ -310,7 +310,7 @@
       "slug": "claude-fable-5-1-xhigh",
       "intelligence_index": 50,
       "cost_per_task": 10.85,
-      "median_output_tokens_per_second": 59,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-01"
     },
     {
@@ -318,7 +318,7 @@
       "slug": "claude-fable-5-2",
       "intelligence_index": 65,
       "cost_per_task": 26.54,
-      "median_output_tokens_per_second": 93,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-09"
     },
     {
@@ -326,7 +326,7 @@
       "slug": "claude-fable-5-2-high",
       "intelligence_index": 62,
       "cost_per_task": 9.08,
-      "median_output_tokens_per_second": 75,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-09"
     },
     {
@@ -334,7 +334,7 @@
       "slug": "claude-fable-5-2-low",
       "intelligence_index": 54,
       "cost_per_task": 3.1,
-      "median_output_tokens_per_second": 75,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-09"
     },
     {
@@ -342,7 +342,7 @@
       "slug": "claude-fable-5-2-medium",
       "intelligence_index": 56,
       "cost_per_task": 3.8,
-      "median_output_tokens_per_second": 75,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-09"
     },
     {
@@ -350,47 +350,47 @@
       "slug": "claude-fable-5-2-xhigh",
       "intelligence_index": 62,
       "cost_per_task": 14.83,
-      "median_output_tokens_per_second": 79,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-09"
     },
     {
       "name": "Claude Haiku 5.5 (Max)",
       "slug": "claude-haiku-5-5",
       "intelligence_index": 37,
-      "cost_per_task": 0.41,
-      "median_output_tokens_per_second": 229,
+      "cost_per_task": 1.87,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-07"
     },
     {
       "name": "Claude Haiku 5.5 (High)",
       "slug": "claude-haiku-5-5-high",
       "intelligence_index": 30,
-      "cost_per_task": 0.16,
-      "median_output_tokens_per_second": 160,
+      "cost_per_task": 0.66,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-07"
     },
     {
       "name": "Claude Haiku 5.5 (Low)",
       "slug": "claude-haiku-5-5-low",
       "intelligence_index": 19,
-      "cost_per_task": 0.0438,
-      "median_output_tokens_per_second": 153,
+      "cost_per_task": 0.12,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-07"
     },
     {
       "name": "Claude Haiku 5.5 (Medium)",
       "slug": "claude-haiku-5-5-medium",
       "intelligence_index": 25,
-      "cost_per_task": 0.0918,
-      "median_output_tokens_per_second": 161,
+      "cost_per_task": 0.34,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-07"
     },
     {
       "name": "Claude Haiku 5.5 (Xhigh)",
       "slug": "claude-haiku-5-5-xhigh",
       "intelligence_index": 35,
-      "cost_per_task": 0.25,
-      "median_output_tokens_per_second": 183,
+      "cost_per_task": 1.09,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-07"
     },
     {
@@ -406,7 +406,7 @@
       "slug": "claude-opus-4-5",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 47,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-11-24"
     },
     {
@@ -414,7 +414,7 @@
       "slug": "claude-opus-4-5-thinking",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 48,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-11-24"
     },
     {
@@ -422,7 +422,7 @@
       "slug": "claude-opus-4-6",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 37,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-02-05"
     },
     {
@@ -430,7 +430,7 @@
       "slug": "claude-opus-4-6-adaptive",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 40,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-02-05"
     },
     {
@@ -438,7 +438,7 @@
       "slug": "claude-opus-4-7",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 49,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-16"
     },
     {
@@ -446,7 +446,7 @@
       "slug": "claude-opus-4-7-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 45,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-16"
     },
     {
@@ -454,7 +454,7 @@
       "slug": "claude-opus-4-8",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 53,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-05-28"
     },
     {
@@ -462,7 +462,7 @@
       "slug": "claude-opus-5",
       "intelligence_index": 44,
       "cost_per_task": 11.82,
-      "median_output_tokens_per_second": 51,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-24"
     },
     {
@@ -470,7 +470,7 @@
       "slug": "claude-opus-5-5",
       "intelligence_index": 59,
       "cost_per_task": 10.04,
-      "median_output_tokens_per_second": 96,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-22"
     },
     {
@@ -478,7 +478,7 @@
       "slug": "claude-opus-5-5-high",
       "intelligence_index": 52,
       "cost_per_task": 3.46,
-      "median_output_tokens_per_second": 79,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-22"
     },
     {
@@ -486,7 +486,7 @@
       "slug": "claude-opus-5-5-low",
       "intelligence_index": 35,
       "cost_per_task": 0.98,
-      "median_output_tokens_per_second": 75,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-22"
     },
     {
@@ -494,7 +494,7 @@
       "slug": "claude-opus-5-5-medium",
       "intelligence_index": 48,
       "cost_per_task": 2.45,
-      "median_output_tokens_per_second": 75,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-22"
     },
     {
@@ -502,7 +502,7 @@
       "slug": "claude-opus-5-5-xhigh",
       "intelligence_index": 58,
       "cost_per_task": 6.05,
-      "median_output_tokens_per_second": 81,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-22"
     },
     {
@@ -510,7 +510,7 @@
       "slug": "claude-opus-5-high",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 49,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-24"
     },
     {
@@ -518,7 +518,7 @@
       "slug": "claude-opus-5-low",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 51,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-24"
     },
     {
@@ -526,7 +526,7 @@
       "slug": "claude-opus-5-medium",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 50,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-24"
     },
     {
@@ -534,7 +534,7 @@
       "slug": "claude-opus-5-xhigh",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 51,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-24"
     },
     {
@@ -542,7 +542,7 @@
       "slug": "claude-sonnet-4-6",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 43,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-02-17"
     },
     {
@@ -550,7 +550,7 @@
       "slug": "claude-sonnet-4-6-adaptive",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 45,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-02-17"
     },
     {
@@ -558,7 +558,7 @@
       "slug": "claude-sonnet-4-6-non-reasoning-low-effort",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 42,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-02-17"
     },
     {
@@ -566,7 +566,7 @@
       "slug": "claude-sonnet-5",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 77,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-06-30"
     },
     {
@@ -574,7 +574,7 @@
       "slug": "claude-sonnet-5-5",
       "intelligence_index": 55,
       "cost_per_task": 10.02,
-      "median_output_tokens_per_second": 130,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-28"
     },
     {
@@ -582,7 +582,7 @@
       "slug": "claude-sonnet-5-5-high",
       "intelligence_index": 41,
       "cost_per_task": 1.64,
-      "median_output_tokens_per_second": 98,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-28"
     },
     {
@@ -590,7 +590,7 @@
       "slug": "claude-sonnet-5-5-low",
       "intelligence_index": 26,
       "cost_per_task": 0.51,
-      "median_output_tokens_per_second": 100,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-28"
     },
     {
@@ -598,7 +598,7 @@
       "slug": "claude-sonnet-5-5-medium",
       "intelligence_index": 31,
       "cost_per_task": 0.78,
-      "median_output_tokens_per_second": 101,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-28"
     },
     {
@@ -606,7 +606,7 @@
       "slug": "claude-sonnet-5-5-xhigh",
       "intelligence_index": 50,
       "cost_per_task": 4.09,
-      "median_output_tokens_per_second": 101,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-28"
     },
     {
@@ -614,7 +614,7 @@
       "slug": "claude-sonnet-5-high",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 66,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-06-30"
     },
     {
@@ -622,7 +622,7 @@
       "slug": "claude-sonnet-5-low",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 65,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-06-30"
     },
     {
@@ -630,7 +630,7 @@
       "slug": "claude-sonnet-5-medium",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 61,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-06-30"
     },
     {
@@ -638,7 +638,7 @@
       "slug": "claude-sonnet-5-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 63,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-06-30"
     },
     {
@@ -646,7 +646,7 @@
       "slug": "claude-sonnet-5-xhigh",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 70,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-06-30"
     },
     {
@@ -662,7 +662,7 @@
       "slug": "command-a",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 48,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-03-13"
     },
     {
@@ -670,7 +670,7 @@
       "slug": "command-a-plus",
       "intelligence_index": 6,
       "cost_per_task": 0,
-      "median_output_tokens_per_second": 179,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-05-20"
     },
     {
@@ -742,7 +742,7 @@
       "slug": "deepseek-r1",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 49,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-05-28"
     },
     {
@@ -750,7 +750,7 @@
       "slug": "deepseek-r1-0120",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 156,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-01-20"
     },
     {
@@ -830,7 +830,7 @@
       "slug": "deepseek-v3",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 29,
+      "median_output_tokens_per_second": null,
       "release_date": "2024-12-26"
     },
     {
@@ -846,7 +846,7 @@
       "slug": "deepseek-v3-1",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 104,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-08-21"
     },
     {
@@ -854,7 +854,7 @@
       "slug": "deepseek-v3-1-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 110,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-08-21"
     },
     {
@@ -918,7 +918,7 @@
       "slug": "deepseek-v4-1-flash",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 229,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-10"
     },
     {
@@ -926,7 +926,7 @@
       "slug": "deepseek-v4-1-flash-1017",
       "intelligence_index": 32,
       "cost_per_task": 0.6,
-      "median_output_tokens_per_second": 202,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-17"
     },
     {
@@ -934,7 +934,7 @@
       "slug": "deepseek-v4-1-flash-1017-high",
       "intelligence_index": 29,
       "cost_per_task": 0.46,
-      "median_output_tokens_per_second": 217,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-17"
     },
     {
@@ -942,7 +942,7 @@
       "slug": "deepseek-v4-1-flash-1017-non-reasoning",
       "intelligence_index": 19,
       "cost_per_task": 0.43,
-      "median_output_tokens_per_second": 199,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-17"
     },
     {
@@ -950,7 +950,7 @@
       "slug": "deepseek-v4-1-flash-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 270,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-10"
     },
     {
@@ -958,7 +958,7 @@
       "slug": "deepseek-v4-flash",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 158,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-31"
     },
     {
@@ -966,7 +966,7 @@
       "slug": "deepseek-v4-flash-0420",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 151,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-24"
     },
     {
@@ -990,7 +990,7 @@
       "slug": "deepseek-v4-flash-vision",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 176,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-21"
     },
     {
@@ -998,7 +998,7 @@
       "slug": "deepseek-v4-pro",
       "intelligence_index": 23,
       "cost_per_task": 1.77,
-      "median_output_tokens_per_second": 74,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-13"
     },
     {
@@ -1006,7 +1006,7 @@
       "slug": "deepseek-v4-pro-0424",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 76,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-24"
     },
     {
@@ -1022,7 +1022,7 @@
       "slug": "deepseek-v4-pro-0424-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 147,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-24"
     },
     {
@@ -1030,7 +1030,7 @@
       "slug": "deepseek-v4-pro-high",
       "intelligence_index": 21,
       "cost_per_task": 0.85,
-      "median_output_tokens_per_second": 73,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-13"
     },
     {
@@ -1038,7 +1038,7 @@
       "slug": "deepseek-v4-pro-non-reasoning",
       "intelligence_index": 13,
       "cost_per_task": 0.98,
-      "median_output_tokens_per_second": 77,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-13"
     },
     {
@@ -1118,7 +1118,7 @@
       "slug": "ernie-5-5-flash",
       "intelligence_index": 31,
       "cost_per_task": 1.14,
-      "median_output_tokens_per_second": 238,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-23"
     },
     {
@@ -1310,7 +1310,7 @@
       "slug": "gemini-2-5-flash",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 360,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-05-20"
     },
     {
@@ -1326,7 +1326,7 @@
       "slug": "gemini-2-5-flash-lite",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 293,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-06-17"
     },
     {
@@ -1350,7 +1350,7 @@
       "slug": "gemini-2-5-flash-lite-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 333,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-06-17"
     },
     {
@@ -1374,7 +1374,7 @@
       "slug": "gemini-2-5-flash-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 416,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-05-20"
     },
     {
@@ -1390,7 +1390,7 @@
       "slug": "gemini-2-5-pro",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 120,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-06-05"
     },
     {
@@ -1414,7 +1414,7 @@
       "slug": "gemini-3-1-flash-lite-preview",
       "intelligence_index": 6,
       "cost_per_task": 0.21,
-      "median_output_tokens_per_second": 340,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-03-03"
     },
     {
@@ -1422,7 +1422,7 @@
       "slug": "gemini-3-1-pro-preview",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 152,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-02-19"
     },
     {
@@ -1430,7 +1430,7 @@
       "slug": "gemini-3-5-flash",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 207,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-05-19"
     },
     {
@@ -1438,7 +1438,7 @@
       "slug": "gemini-3-5-flash-lite",
       "intelligence_index": 12,
       "cost_per_task": 0.69,
-      "median_output_tokens_per_second": 434,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-21"
     },
     {
@@ -1446,7 +1446,7 @@
       "slug": "gemini-3-5-flash-medium",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 192,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-05-19"
     },
     {
@@ -1454,7 +1454,7 @@
       "slug": "gemini-3-5-flash-minimal",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 193,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-05-19"
     },
     {
@@ -1462,7 +1462,7 @@
       "slug": "gemini-3-6-flash",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 217,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-21"
     },
     {
@@ -1494,7 +1494,7 @@
       "slug": "gemini-3-8-flash",
       "intelligence_index": 31,
       "cost_per_task": 3.02,
-      "median_output_tokens_per_second": 120,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-02"
     },
     {
@@ -1502,7 +1502,7 @@
       "slug": "gemini-3-8-flash-low",
       "intelligence_index": 22,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 121,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-02"
     },
     {
@@ -1510,7 +1510,7 @@
       "slug": "gemini-3-8-flash-medium",
       "intelligence_index": 30,
       "cost_per_task": 2.61,
-      "median_output_tokens_per_second": 127,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-02"
     },
     {
@@ -1526,7 +1526,7 @@
       "slug": "gemini-3-flash",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 203,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-12-17"
     },
     {
@@ -1534,7 +1534,7 @@
       "slug": "gemini-3-flash-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 211,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-12-17"
     },
     {
@@ -1558,7 +1558,7 @@
       "slug": "gemini-4-argon",
       "intelligence_index": 51,
       "cost_per_task": 7.06,
-      "median_output_tokens_per_second": 74,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-30"
     },
     {
@@ -1566,7 +1566,7 @@
       "slug": "gemini-4-argon-medium",
       "intelligence_index": 48,
       "cost_per_task": 8.63,
-      "median_output_tokens_per_second": 67,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-30"
     },
     {
@@ -1574,7 +1574,7 @@
       "slug": "gemini-4-carbon",
       "intelligence_index": 60,
       "cost_per_task": 7.76,
-      "median_output_tokens_per_second": 104,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-28"
     },
     {
@@ -1582,7 +1582,7 @@
       "slug": "gemini-4-carbon-low",
       "intelligence_index": 54,
       "cost_per_task": 7.19,
-      "median_output_tokens_per_second": 99,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-28"
     },
     {
@@ -1590,7 +1590,7 @@
       "slug": "gemini-4-carbon-medium",
       "intelligence_index": 58,
       "cost_per_task": 6.59,
-      "median_output_tokens_per_second": 94,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-28"
     },
     {
@@ -1598,7 +1598,7 @@
       "slug": "gemini-4-hydrogen",
       "intelligence_index": 54,
       "cost_per_task": 3.16,
-      "median_output_tokens_per_second": 239,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-12"
     },
     {
@@ -1606,7 +1606,7 @@
       "slug": "gemini-4-hydrogen-high",
       "intelligence_index": 51,
       "cost_per_task": 1.87,
-      "median_output_tokens_per_second": 241,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-12"
     },
     {
@@ -1614,7 +1614,7 @@
       "slug": "gemini-4-hydrogen-low",
       "intelligence_index": 27,
       "cost_per_task": 0.37,
-      "median_output_tokens_per_second": 281,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-12"
     },
     {
@@ -1622,7 +1622,7 @@
       "slug": "gemini-4-hydrogen-medium",
       "intelligence_index": 41,
       "cost_per_task": 0.8,
-      "median_output_tokens_per_second": 243,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-12"
     },
     {
@@ -1630,7 +1630,7 @@
       "slug": "gemini-4-neon",
       "intelligence_index": 62,
       "cost_per_task": 6.44,
-      "median_output_tokens_per_second": 137,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-18"
     },
     {
@@ -1638,7 +1638,7 @@
       "slug": "gemini-4-neon-high",
       "intelligence_index": 60,
       "cost_per_task": 3.74,
-      "median_output_tokens_per_second": 132,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-18"
     },
     {
@@ -1646,7 +1646,7 @@
       "slug": "gemini-4-neon-low",
       "intelligence_index": 44,
       "cost_per_task": 0.88,
-      "median_output_tokens_per_second": 136,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-18"
     },
     {
@@ -1654,7 +1654,7 @@
       "slug": "gemini-4-neon-medium",
       "intelligence_index": 55,
       "cost_per_task": 1.9,
-      "median_output_tokens_per_second": 136,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-18"
     },
     {
@@ -1742,7 +1742,7 @@
       "slug": "gemma-4-26b-a4b",
       "intelligence_index": 4,
       "cost_per_task": 0.16,
-      "median_output_tokens_per_second": 116,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-02"
     },
     {
@@ -1750,7 +1750,7 @@
       "slug": "gemma-4-26b-a4b-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 130,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-02"
     },
     {
@@ -1758,7 +1758,7 @@
       "slug": "gemma-4-31b",
       "intelligence_index": 4,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 36,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-02"
     },
     {
@@ -1766,7 +1766,7 @@
       "slug": "gemma-4-31b-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 69,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-02"
     },
     {
@@ -1806,7 +1806,7 @@
       "slug": "glm-4-5-air",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 83,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-07-28"
     },
     {
@@ -1830,7 +1830,7 @@
       "slug": "glm-4-6",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 68,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-09-30"
     },
     {
@@ -1838,7 +1838,7 @@
       "slug": "glm-4-6-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 57,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-09-30"
     },
     {
@@ -1862,7 +1862,7 @@
       "slug": "glm-4-7",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 77,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-12-22"
     },
     {
@@ -1870,7 +1870,7 @@
       "slug": "glm-4-7-flash",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 71,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-01-19"
     },
     {
@@ -1878,7 +1878,7 @@
       "slug": "glm-4-7-flash-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 64,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-01-19"
     },
     {
@@ -1886,7 +1886,7 @@
       "slug": "glm-4-7-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 75,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-12-22"
     },
     {
@@ -1902,7 +1902,7 @@
       "slug": "glm-5",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 69,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-02-11"
     },
     {
@@ -1910,7 +1910,7 @@
       "slug": "glm-5-1",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 80,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-07"
     },
     {
@@ -1918,7 +1918,7 @@
       "slug": "glm-5-1-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 67,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-07"
     },
     {
@@ -1926,7 +1926,7 @@
       "slug": "glm-5-2",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 69,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-06-16"
     },
     {
@@ -1934,7 +1934,7 @@
       "slug": "glm-5-2-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 185,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-06-16"
     },
     {
@@ -1942,7 +1942,7 @@
       "slug": "glm-5-3",
       "intelligence_index": 32,
       "cost_per_task": 5.01,
-      "median_output_tokens_per_second": 93,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-18"
     },
     {
@@ -1950,7 +1950,7 @@
       "slug": "glm-5-3-flash",
       "intelligence_index": 28,
       "cost_per_task": 0.58,
-      "median_output_tokens_per_second": 62,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-26"
     },
     {
@@ -1958,7 +1958,7 @@
       "slug": "glm-5-3-low",
       "intelligence_index": 23,
       "cost_per_task": 1.57,
-      "median_output_tokens_per_second": 89,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-18"
     },
     {
@@ -1966,7 +1966,7 @@
       "slug": "glm-5-4",
       "intelligence_index": 42,
       "cost_per_task": 5.08,
-      "median_output_tokens_per_second": 104,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-12-02"
     },
     {
@@ -1974,7 +1974,7 @@
       "slug": "glm-5-4-high",
       "intelligence_index": 36,
       "cost_per_task": 3.3,
-      "median_output_tokens_per_second": 104,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-12-02"
     },
     {
@@ -1982,7 +1982,7 @@
       "slug": "glm-5-4-low",
       "intelligence_index": 31,
       "cost_per_task": 2.71,
-      "median_output_tokens_per_second": 107,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-12-02"
     },
     {
@@ -1990,7 +1990,7 @@
       "slug": "glm-5-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 61,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-02-11"
     },
     {
@@ -2038,7 +2038,7 @@
       "slug": "gpt-4-1",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 166,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-04-14"
     },
     {
@@ -2046,7 +2046,7 @@
       "slug": "gpt-4-1-mini",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 72,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-04-14"
     },
     {
@@ -2054,7 +2054,7 @@
       "slug": "gpt-4-1-nano",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 309,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-04-14"
     },
     {
@@ -2070,7 +2070,7 @@
       "slug": "gpt-4-turbo",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 137,
+      "median_output_tokens_per_second": null,
       "release_date": "2023-11-06"
     },
     {
@@ -2078,7 +2078,7 @@
       "slug": "gpt-4o",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 197,
+      "median_output_tokens_per_second": null,
       "release_date": "2024-11-20"
     },
     {
@@ -2086,7 +2086,7 @@
       "slug": "gpt-4o-2024-05-13",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 120,
+      "median_output_tokens_per_second": null,
       "release_date": "2024-05-13"
     },
     {
@@ -2094,7 +2094,7 @@
       "slug": "gpt-4o-2024-08-06",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 127,
+      "median_output_tokens_per_second": null,
       "release_date": "2024-08-06"
     },
     {
@@ -2118,7 +2118,7 @@
       "slug": "gpt-4o-mini",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 87,
+      "median_output_tokens_per_second": null,
       "release_date": "2024-07-18"
     },
     {
@@ -2142,7 +2142,7 @@
       "slug": "gpt-5",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 97,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-08-07"
     },
     {
@@ -2150,7 +2150,7 @@
       "slug": "gpt-5-1",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 90,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-11-13"
     },
     {
@@ -2158,7 +2158,7 @@
       "slug": "gpt-5-1-codex",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 128,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-11-13"
     },
     {
@@ -2166,7 +2166,7 @@
       "slug": "gpt-5-1-codex-mini",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 176,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-11-13"
     },
     {
@@ -2174,7 +2174,7 @@
       "slug": "gpt-5-1-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 85,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-11-13"
     },
     {
@@ -2182,7 +2182,7 @@
       "slug": "gpt-5-2",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 76,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-12-11"
     },
     {
@@ -2190,7 +2190,7 @@
       "slug": "gpt-5-2-codex",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 113,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-12-11"
     },
     {
@@ -2206,7 +2206,7 @@
       "slug": "gpt-5-2-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 64,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-12-11"
     },
     {
@@ -2214,7 +2214,7 @@
       "slug": "gpt-5-3-codex",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 71,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-02-05"
     },
     {
@@ -2222,7 +2222,7 @@
       "slug": "gpt-5-4",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 85,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-03-05"
     },
     {
@@ -2230,7 +2230,7 @@
       "slug": "gpt-5-4-low",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 58,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-03-05"
     },
     {
@@ -2238,7 +2238,7 @@
       "slug": "gpt-5-4-mini",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 228,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-03-17"
     },
     {
@@ -2246,7 +2246,7 @@
       "slug": "gpt-5-4-mini-medium",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 196,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-03-17"
     },
     {
@@ -2254,7 +2254,7 @@
       "slug": "gpt-5-4-mini-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 176,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-03-17"
     },
     {
@@ -2262,7 +2262,7 @@
       "slug": "gpt-5-4-nano",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 160,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-03-17"
     },
     {
@@ -2270,7 +2270,7 @@
       "slug": "gpt-5-4-nano-medium",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 161,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-03-17"
     },
     {
@@ -2278,7 +2278,7 @@
       "slug": "gpt-5-4-nano-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 161,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-03-17"
     },
     {
@@ -2286,7 +2286,7 @@
       "slug": "gpt-5-4-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 62,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-03-05"
     },
     {
@@ -2302,7 +2302,7 @@
       "slug": "gpt-5-5",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 72,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-23"
     },
     {
@@ -2310,7 +2310,7 @@
       "slug": "gpt-5-5-high",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 69,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-23"
     },
     {
@@ -2326,7 +2326,7 @@
       "slug": "gpt-5-5-instant-06-26",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 166,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-06-25"
     },
     {
@@ -2334,7 +2334,7 @@
       "slug": "gpt-5-5-low",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 60,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-23"
     },
     {
@@ -2342,7 +2342,7 @@
       "slug": "gpt-5-5-medium",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 66,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-23"
     },
     {
@@ -2350,7 +2350,7 @@
       "slug": "gpt-5-5-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 65,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-23"
     },
     {
@@ -2365,8 +2365,8 @@
       "name": "GPT-5.6 Luna (Max)",
       "slug": "gpt-5-6-luna",
       "intelligence_index": 24,
-      "cost_per_task": 0.33,
-      "median_output_tokens_per_second": 115,
+      "cost_per_task": 0.34,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-09"
     },
     {
@@ -2374,7 +2374,7 @@
       "slug": "gpt-5-6-luna-high",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 113,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-09"
     },
     {
@@ -2382,7 +2382,7 @@
       "slug": "gpt-5-6-luna-low",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 115,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-09"
     },
     {
@@ -2390,7 +2390,7 @@
       "slug": "gpt-5-6-luna-medium",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 112,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-09"
     },
     {
@@ -2398,7 +2398,7 @@
       "slug": "gpt-5-6-luna-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 107,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-09"
     },
     {
@@ -2406,7 +2406,7 @@
       "slug": "gpt-5-6-luna-xhigh",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 113,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-09"
     },
     {
@@ -2414,7 +2414,7 @@
       "slug": "gpt-5-6-sol",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 121,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-09"
     },
     {
@@ -2422,7 +2422,7 @@
       "slug": "gpt-5-6-sol-high",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 120,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-09"
     },
     {
@@ -2430,7 +2430,7 @@
       "slug": "gpt-5-6-sol-low",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 104,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-09"
     },
     {
@@ -2438,7 +2438,7 @@
       "slug": "gpt-5-6-sol-medium",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 111,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-09"
     },
     {
@@ -2446,7 +2446,7 @@
       "slug": "gpt-5-6-sol-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 115,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-09"
     },
     {
@@ -2454,15 +2454,15 @@
       "slug": "gpt-5-6-sol-xhigh",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 116,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-09"
     },
     {
       "name": "GPT-5.6 Terra (Max)",
       "slug": "gpt-5-6-terra",
       "intelligence_index": 32,
-      "cost_per_task": 3.73,
-      "median_output_tokens_per_second": 105,
+      "cost_per_task": 3.87,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-09"
     },
     {
@@ -2470,7 +2470,7 @@
       "slug": "gpt-5-6-terra-high",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 95,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-09"
     },
     {
@@ -2478,7 +2478,7 @@
       "slug": "gpt-5-6-terra-low",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 91,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-09"
     },
     {
@@ -2486,7 +2486,7 @@
       "slug": "gpt-5-6-terra-medium",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 93,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-09"
     },
     {
@@ -2494,7 +2494,7 @@
       "slug": "gpt-5-6-terra-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 87,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-09"
     },
     {
@@ -2502,7 +2502,7 @@
       "slug": "gpt-5-6-terra-xhigh",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 91,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-09"
     },
     {
@@ -2518,7 +2518,7 @@
       "slug": "gpt-5-codex",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 170,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-09-23"
     },
     {
@@ -2526,7 +2526,7 @@
       "slug": "gpt-5-low",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 86,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-08-07"
     },
     {
@@ -2534,7 +2534,7 @@
       "slug": "gpt-5-medium",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 98,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-08-07"
     },
     {
@@ -2542,7 +2542,7 @@
       "slug": "gpt-5-mini",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 112,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-08-07"
     },
     {
@@ -2550,7 +2550,7 @@
       "slug": "gpt-5-mini-medium",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 96,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-08-07"
     },
     {
@@ -2558,7 +2558,7 @@
       "slug": "gpt-5-mini-minimal",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 105,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-08-07"
     },
     {
@@ -2566,7 +2566,7 @@
       "slug": "gpt-5-minimal",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 80,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-08-07"
     },
     {
@@ -2574,7 +2574,7 @@
       "slug": "gpt-5-nano",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 286,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-08-07"
     },
     {
@@ -2582,7 +2582,7 @@
       "slug": "gpt-5-nano-medium",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 264,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-08-07"
     },
     {
@@ -2590,47 +2590,47 @@
       "slug": "gpt-5-nano-minimal",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 290,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-08-07"
     },
     {
       "name": "GPT-6.1 Sol (Max)",
       "slug": "gpt-6-1-sol",
       "intelligence_index": 55,
-      "cost_per_task": 1.27,
-      "median_output_tokens_per_second": 52,
+      "cost_per_task": 1.46,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-29"
     },
     {
       "name": "GPT-6.1 Sol (High)",
       "slug": "gpt-6-1-sol-high",
       "intelligence_index": 50,
-      "cost_per_task": 0.59,
-      "median_output_tokens_per_second": 47,
+      "cost_per_task": 0.64,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-29"
     },
     {
       "name": "GPT-6.1 Sol (Low)",
       "slug": "gpt-6-1-sol-low",
       "intelligence_index": 35,
-      "cost_per_task": 0.16,
-      "median_output_tokens_per_second": 46,
+      "cost_per_task": 0.17,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-29"
     },
     {
       "name": "GPT-6.1 Sol (Medium)",
       "slug": "gpt-6-1-sol-medium",
       "intelligence_index": 46,
-      "cost_per_task": 0.36,
-      "median_output_tokens_per_second": 44,
+      "cost_per_task": 0.38,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-29"
     },
     {
       "name": "GPT-6.1 Sol (Xhigh)",
       "slug": "gpt-6-1-sol-xhigh",
       "intelligence_index": 52,
-      "cost_per_task": 0.76,
-      "median_output_tokens_per_second": 46,
+      "cost_per_task": 0.85,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-29"
     },
     {
@@ -2638,7 +2638,7 @@
       "slug": "gpt-6-1-terra",
       "intelligence_index": 51,
       "cost_per_task": 0.96,
-      "median_output_tokens_per_second": 86,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-26"
     },
     {
@@ -2646,7 +2646,7 @@
       "slug": "gpt-6-1-terra-high",
       "intelligence_index": 43,
       "cost_per_task": 0.26,
-      "median_output_tokens_per_second": 70,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-26"
     },
     {
@@ -2654,7 +2654,7 @@
       "slug": "gpt-6-1-terra-low",
       "intelligence_index": 29,
       "cost_per_task": 0.0713,
-      "median_output_tokens_per_second": 68,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-26"
     },
     {
@@ -2662,7 +2662,7 @@
       "slug": "gpt-6-1-terra-medium",
       "intelligence_index": 38,
       "cost_per_task": 0.17,
-      "median_output_tokens_per_second": 67,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-26"
     },
     {
@@ -2670,7 +2670,7 @@
       "slug": "gpt-6-1-terra-non-reasoning",
       "intelligence_index": 30,
       "cost_per_task": 0.23,
-      "median_output_tokens_per_second": 65,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-26"
     },
     {
@@ -2678,7 +2678,7 @@
       "slug": "gpt-6-1-terra-xhigh",
       "intelligence_index": 45,
       "cost_per_task": 0.4,
-      "median_output_tokens_per_second": 66,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-26"
     },
     {
@@ -2686,7 +2686,7 @@
       "slug": "gpt-6-2-astra",
       "intelligence_index": 62,
       "cost_per_task": 4,
-      "median_output_tokens_per_second": 45,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-17"
     },
     {
@@ -2694,7 +2694,7 @@
       "slug": "gpt-6-2-astra-high",
       "intelligence_index": 60,
       "cost_per_task": 2.07,
-      "median_output_tokens_per_second": 35,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-17"
     },
     {
@@ -2702,7 +2702,7 @@
       "slug": "gpt-6-2-astra-low",
       "intelligence_index": 46,
       "cost_per_task": 0.66,
-      "median_output_tokens_per_second": 34,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-17"
     },
     {
@@ -2710,7 +2710,7 @@
       "slug": "gpt-6-2-astra-medium",
       "intelligence_index": 57,
       "cost_per_task": 1.62,
-      "median_output_tokens_per_second": 35,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-17"
     },
     {
@@ -2718,7 +2718,7 @@
       "slug": "gpt-6-2-astra-xhigh",
       "intelligence_index": 62,
       "cost_per_task": 2.52,
-      "median_output_tokens_per_second": 38,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-17"
     },
     {
@@ -2726,7 +2726,7 @@
       "slug": "gpt-6-2-sol",
       "intelligence_index": 57,
       "cost_per_task": 1.01,
-      "median_output_tokens_per_second": 70,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-17"
     },
     {
@@ -2734,7 +2734,7 @@
       "slug": "gpt-6-2-sol-high",
       "intelligence_index": 55,
       "cost_per_task": 0.56,
-      "median_output_tokens_per_second": 55,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-17"
     },
     {
@@ -2742,7 +2742,7 @@
       "slug": "gpt-6-2-sol-low",
       "intelligence_index": 41,
       "cost_per_task": 0.18,
-      "median_output_tokens_per_second": 56,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-17"
     },
     {
@@ -2750,7 +2750,7 @@
       "slug": "gpt-6-2-sol-medium",
       "intelligence_index": 52,
       "cost_per_task": 0.41,
-      "median_output_tokens_per_second": 53,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-17"
     },
     {
@@ -2758,103 +2758,151 @@
       "slug": "gpt-6-2-sol-xhigh",
       "intelligence_index": 56,
       "cost_per_task": 0.65,
-      "median_output_tokens_per_second": 56,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-17"
+    },
+    {
+      "name": "GPT-6.3 Astra (Max)",
+      "slug": "gpt-6-3-astra",
+      "intelligence_index": 64,
+      "cost_per_task": 6.13,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-11"
+    },
+    {
+      "name": "GPT-6.3 Astra (High)",
+      "slug": "gpt-6-3-astra-high",
+      "intelligence_index": 61,
+      "cost_per_task": 1.95,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-11"
+    },
+    {
+      "name": "GPT-6.3 Astra (Low)",
+      "slug": "gpt-6-3-astra-low",
+      "intelligence_index": 43,
+      "cost_per_task": 0.39,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-11"
+    },
+    {
+      "name": "GPT-6.3 Astra (Medium)",
+      "slug": "gpt-6-3-astra-medium",
+      "intelligence_index": 57,
+      "cost_per_task": 1.01,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-11"
+    },
+    {
+      "name": "GPT-6.3 Astra (Persistent)",
+      "slug": "gpt-6-3-astra-persistent",
+      "intelligence_index": 63,
+      "cost_per_task": 18.53,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-11"
+    },
+    {
+      "name": "GPT-6.3 Astra (Xhigh)",
+      "slug": "gpt-6-3-astra-xhigh",
+      "intelligence_index": 62,
+      "cost_per_task": 2.74,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-11"
     },
     {
       "name": "GPT-6 Astra (Max)",
       "slug": "gpt-6-astra",
       "intelligence_index": 57,
-      "cost_per_task": 6.24,
-      "median_output_tokens_per_second": 51,
+      "cost_per_task": 7.09,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-03"
     },
     {
       "name": "GPT-6 Astra (High)",
       "slug": "gpt-6-astra-high",
       "intelligence_index": 55,
-      "cost_per_task": 3.24,
-      "median_output_tokens_per_second": 46,
+      "cost_per_task": 3.45,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-03"
     },
     {
       "name": "GPT-6 Astra (Low)",
       "slug": "gpt-6-astra-low",
       "intelligence_index": 43,
-      "cost_per_task": 1.42,
-      "median_output_tokens_per_second": 45,
+      "cost_per_task": 1.54,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-03"
     },
     {
       "name": "GPT-6 Astra (Medium)",
       "slug": "gpt-6-astra-medium",
       "intelligence_index": 52,
-      "cost_per_task": 2.73,
-      "median_output_tokens_per_second": 45,
+      "cost_per_task": 3,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-03"
     },
     {
       "name": "GPT-6 Astra (Xhigh)",
       "slug": "gpt-6-astra-xhigh",
       "intelligence_index": 55,
-      "cost_per_task": 3.66,
-      "median_output_tokens_per_second": 52,
+      "cost_per_task": 3.91,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-03"
     },
     {
       "name": "GPT-6 Luna (Max)",
       "slug": "gpt-6-luna",
       "intelligence_index": 28,
-      "cost_per_task": 0.15,
-      "median_output_tokens_per_second": 159,
+      "cost_per_task": 0.2,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-22"
     },
     {
       "name": "GPT-6 Luna (High)",
       "slug": "gpt-6-luna-high",
       "intelligence_index": 21,
-      "cost_per_task": 0.0729,
-      "median_output_tokens_per_second": 151,
+      "cost_per_task": 0.0845,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-22"
     },
     {
       "name": "GPT-6 Luna (Low)",
       "slug": "gpt-6-luna-low",
       "intelligence_index": 10,
-      "cost_per_task": 0.0051,
-      "median_output_tokens_per_second": 151,
+      "cost_per_task": 0.0056,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-22"
     },
     {
       "name": "GPT-6 Luna (Medium)",
       "slug": "gpt-6-luna-medium",
       "intelligence_index": 18,
-      "cost_per_task": 0.0422,
-      "median_output_tokens_per_second": 153,
+      "cost_per_task": 0.0459,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-22"
     },
     {
       "name": "GPT-6 Luna (Non-reasoning)",
       "slug": "gpt-6-luna-non-reasoning",
       "intelligence_index": 9,
-      "cost_per_task": 0.0714,
-      "median_output_tokens_per_second": 151,
+      "cost_per_task": 0.0985,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-22"
     },
     {
       "name": "GPT-6 Luna (Xhigh)",
       "slug": "gpt-6-luna-xhigh",
       "intelligence_index": 23,
-      "cost_per_task": 0.1,
-      "median_output_tokens_per_second": 165,
+      "cost_per_task": 0.14,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-22"
     },
     {
       "name": "GPT-6 Sol (Max)",
       "slug": "gpt-6-sol",
       "intelligence_index": 44,
-      "cost_per_task": 2.47,
-      "median_output_tokens_per_second": 132,
+      "cost_per_task": 3.28,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-22"
     },
     {
@@ -2870,7 +2918,7 @@
       "slug": "gpt-6-sol-high",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 126,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-22"
     },
     {
@@ -2878,7 +2926,7 @@
       "slug": "gpt-6-sol-low",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 122,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-22"
     },
     {
@@ -2894,7 +2942,7 @@
       "slug": "gpt-6-sol-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 114,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-22"
     },
     {
@@ -2902,7 +2950,7 @@
       "slug": "gpt-6-sol-xhigh",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 119,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-22"
     },
     {
@@ -2910,7 +2958,7 @@
       "slug": "gpt-oss-120b",
       "intelligence_index": 4,
       "cost_per_task": 0.35,
-      "median_output_tokens_per_second": 243,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-08-05"
     },
     {
@@ -2918,7 +2966,7 @@
       "slug": "gpt-oss-120b-low",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 263,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-08-05"
     },
     {
@@ -2926,7 +2974,7 @@
       "slug": "gpt-oss-20b",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 147,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-08-05"
     },
     {
@@ -2934,7 +2982,7 @@
       "slug": "gpt-oss-20b-low",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 263,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-08-05"
     },
     {
@@ -3038,7 +3086,7 @@
       "slug": "granite-4-2-8b",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 41,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-25"
     },
     {
@@ -3086,7 +3134,7 @@
       "slug": "grok-4",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 76,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-07-10"
     },
     {
@@ -3110,7 +3158,7 @@
       "slug": "grok-4-20",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 135,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-07"
     },
     {
@@ -3134,7 +3182,7 @@
       "slug": "grok-4-20-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 129,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-07"
     },
     {
@@ -3142,7 +3190,7 @@
       "slug": "grok-4-3",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 89,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-30"
     },
     {
@@ -3150,7 +3198,7 @@
       "slug": "grok-4-3-low",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 89,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-30"
     },
     {
@@ -3158,7 +3206,7 @@
       "slug": "grok-4-3-medium",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 86,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-30"
     },
     {
@@ -3166,7 +3214,7 @@
       "slug": "grok-4-3-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 89,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-30"
     },
     {
@@ -3174,7 +3222,7 @@
       "slug": "grok-4-5",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 63,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-08"
     },
     {
@@ -3182,7 +3230,7 @@
       "slug": "grok-4-6",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 86,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-12"
     },
     {
@@ -3190,7 +3238,7 @@
       "slug": "grok-4-6-low",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 84,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-12"
     },
     {
@@ -3198,39 +3246,39 @@
       "slug": "grok-4-6-medium",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 88,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-12"
     },
     {
       "name": "Grok 4.6 (Xhigh)",
       "slug": "grok-4-6-xhigh",
       "intelligence_index": 31,
-      "cost_per_task": 4.68,
-      "median_output_tokens_per_second": 91,
+      "cost_per_task": 6.26,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-12"
     },
     {
       "name": "Grok 4.7 (Xhigh)",
       "slug": "grok-4-7",
       "intelligence_index": 35,
-      "cost_per_task": 7.77,
-      "median_output_tokens_per_second": 109,
+      "cost_per_task": 12.43,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-21"
     },
     {
       "name": "Grok 4.7 (High)",
       "slug": "grok-4-7-high",
       "intelligence_index": 35,
-      "cost_per_task": 6.18,
-      "median_output_tokens_per_second": 100,
+      "cost_per_task": 9.39,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-21"
     },
     {
       "name": "Grok 4.7 (Low)",
       "slug": "grok-4-7-low",
       "intelligence_index": 31,
-      "cost_per_task": 2.92,
-      "median_output_tokens_per_second": 100,
+      "cost_per_task": 3.72,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-21"
     },
     {
@@ -3286,7 +3334,7 @@
       "slug": "hermes-4-llama-3-1-405b",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 40,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-08-27"
     },
     {
@@ -3294,7 +3342,7 @@
       "slug": "hermes-4-llama-3-1-405b-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 41,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-08-27"
     },
     {
@@ -3318,7 +3366,7 @@
       "slug": "hy3",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 66,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-06"
     },
     {
@@ -3358,7 +3406,7 @@
       "slug": "inkling",
       "intelligence_index": 13,
       "cost_per_task": 1.35,
-      "median_output_tokens_per_second": 126,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-15"
     },
     {
@@ -3366,7 +3414,7 @@
       "slug": "inkling-2-mini",
       "intelligence_index": 20,
       "cost_per_task": 0.59,
-      "median_output_tokens_per_second": 118,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-20"
     },
     {
@@ -3374,7 +3422,7 @@
       "slug": "inkling-2-small",
       "intelligence_index": 31,
       "cost_per_task": 1.18,
-      "median_output_tokens_per_second": 116,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-05"
     },
     {
@@ -3382,7 +3430,7 @@
       "slug": "inkling-high",
       "intelligence_index": 11,
       "cost_per_task": 0.62,
-      "median_output_tokens_per_second": 124,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-15"
     },
     {
@@ -3390,7 +3438,7 @@
       "slug": "inkling-small",
       "intelligence_index": 13,
       "cost_per_task": 0.2,
-      "median_output_tokens_per_second": 173,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-30"
     },
     {
@@ -3398,7 +3446,7 @@
       "slug": "inkling-small-high",
       "intelligence_index": 10,
       "cost_per_task": 0.0614,
-      "median_output_tokens_per_second": 168,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-30"
     },
     {
@@ -3566,7 +3614,7 @@
       "slug": "k2-horizon-375b-a23b",
       "intelligence_index": 18,
       "cost_per_task": 0,
-      "median_output_tokens_per_second": 899,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-03"
     },
     {
@@ -3638,7 +3686,7 @@
       "slug": "kimi-k2",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 88,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-07-11"
     },
     {
@@ -3646,7 +3694,7 @@
       "slug": "kimi-k2-0905",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 87,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-09-05"
     },
     {
@@ -3654,7 +3702,7 @@
       "slug": "kimi-k2-5",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 68,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-01-27"
     },
     {
@@ -3662,7 +3710,7 @@
       "slug": "kimi-k2-5-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 195,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-01-27"
     },
     {
@@ -3670,7 +3718,7 @@
       "slug": "kimi-k2-6",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 42,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-20"
     },
     {
@@ -3678,7 +3726,7 @@
       "slug": "kimi-k2-6-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 38,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-20"
     },
     {
@@ -3686,7 +3734,7 @@
       "slug": "kimi-k2-7-code",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 104,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-06-12"
     },
     {
@@ -3694,7 +3742,7 @@
       "slug": "kimi-k2-thinking",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 122,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-11-06"
     },
     {
@@ -3702,7 +3750,7 @@
       "slug": "kimi-k3",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 57,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-16"
     },
     {
@@ -3710,7 +3758,7 @@
       "slug": "kimi-k3-1-pro",
       "intelligence_index": 47,
       "cost_per_task": 3.68,
-      "median_output_tokens_per_second": 29,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-23"
     },
     {
@@ -3718,7 +3766,7 @@
       "slug": "kimi-k3-low",
       "intelligence_index": 17,
       "cost_per_task": 2.37,
-      "median_output_tokens_per_second": 55,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-16"
     },
     {
@@ -3814,7 +3862,7 @@
       "slug": "lfm3-1-7b",
       "intelligence_index": 6,
       "cost_per_task": 0.17,
-      "median_output_tokens_per_second": 369,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-27"
     },
     {
@@ -3822,7 +3870,7 @@
       "slug": "lfm3-vl-2b",
       "intelligence_index": 2,
       "cost_per_task": 0.12,
-      "median_output_tokens_per_second": 379,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-27"
     },
     {
@@ -3854,7 +3902,7 @@
       "slug": "ling-3-0-flash",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 101,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-04"
     },
     {
@@ -3878,7 +3926,7 @@
       "slug": "ling-3-0-tiny",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 183,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-06"
     },
     {
@@ -3894,7 +3942,7 @@
       "slug": "ling-3-1-flash-1001",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 44,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-01"
     },
     {
@@ -3910,7 +3958,7 @@
       "slug": "ling-3-2-flash",
       "intelligence_index": 33,
       "cost_per_task": 0.76,
-      "median_output_tokens_per_second": 113,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-12-05"
     },
     {
@@ -3918,7 +3966,7 @@
       "slug": "ling-flash-2-0",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 55,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-09-17"
     },
     {
@@ -3982,7 +4030,7 @@
       "slug": "llama-3-1-instruct-8b",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 142,
+      "median_output_tokens_per_second": null,
       "release_date": "2024-07-23"
     },
     {
@@ -4046,7 +4094,7 @@
       "slug": "llama-3-3-instruct-70b",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 93,
+      "median_output_tokens_per_second": null,
       "release_date": "2024-12-06"
     },
     {
@@ -4086,7 +4134,7 @@
       "slug": "llama-4-maverick",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 202,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-04-05"
     },
     {
@@ -4094,7 +4142,7 @@
       "slug": "llama-4-scout",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 136,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-04-05"
     },
     {
@@ -4126,7 +4174,7 @@
       "slug": "longcat-2-0",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 60,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-06-29"
     },
     {
@@ -4166,7 +4214,7 @@
       "slug": "magistral-small-2509",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 108,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-09-17"
     },
     {
@@ -4178,7 +4226,7 @@
       "release_date": "2026-11-17"
     },
     {
-      "name": "MAI Code 2.1",
+      "name": "MAI Code 2.1 (Max)",
       "slug": "mai-code-2-1",
       "intelligence_index": null,
       "cost_per_task": null,
@@ -4190,7 +4238,7 @@
       "slug": "mercury-2",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 476,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-02-20"
     },
     {
@@ -4198,7 +4246,7 @@
       "slug": "mercury-2-5",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 634,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-08"
     },
     {
@@ -4262,7 +4310,7 @@
       "slug": "mimo-v2-6-flash",
       "intelligence_index": 27,
       "cost_per_task": 0.13,
-      "median_output_tokens_per_second": 36,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-21"
     },
     {
@@ -4270,7 +4318,7 @@
       "slug": "mimo-v2-6-pro",
       "intelligence_index": 30,
       "cost_per_task": 0.26,
-      "median_output_tokens_per_second": 44,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-21"
     },
     {
@@ -4326,7 +4374,7 @@
       "slug": "minicpm5-15b-a2-5b",
       "intelligence_index": 11,
       "cost_per_task": 0,
-      "median_output_tokens_per_second": 157,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-12-03"
     },
     {
@@ -4374,7 +4422,7 @@
       "slug": "minimax-m2",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 129,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-10-26"
     },
     {
@@ -4390,7 +4438,7 @@
       "slug": "minimax-m2-5",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 61,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-02-12"
     },
     {
@@ -4398,7 +4446,7 @@
       "slug": "minimax-m2-7",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 56,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-03-18"
     },
     {
@@ -4406,7 +4454,7 @@
       "slug": "minimax-m3",
       "intelligence_index": 19,
       "cost_per_task": 1.29,
-      "median_output_tokens_per_second": 98,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-06-01"
     },
     {
@@ -4414,7 +4462,7 @@
       "slug": "minimax-m3-1-flash",
       "intelligence_index": 29,
       "cost_per_task": 0.49,
-      "median_output_tokens_per_second": 102,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-19"
     },
     {
@@ -4422,7 +4470,7 @@
       "slug": "minimax-m4",
       "intelligence_index": 47,
       "cost_per_task": 1.74,
-      "median_output_tokens_per_second": 76,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-12-03"
     },
     {
@@ -4430,7 +4478,7 @@
       "slug": "minimax-m4-high",
       "intelligence_index": 40,
       "cost_per_task": 1.57,
-      "median_output_tokens_per_second": 79,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-12-03"
     },
     {
@@ -4438,7 +4486,7 @@
       "slug": "minimax-m4-low",
       "intelligence_index": 40,
       "cost_per_task": 1.32,
-      "median_output_tokens_per_second": 81,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-12-03"
     },
     {
@@ -4446,7 +4494,7 @@
       "slug": "minimax-m4-medium",
       "intelligence_index": 41,
       "cost_per_task": 1.43,
-      "median_output_tokens_per_second": 76,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-12-03"
     },
     {
@@ -4454,7 +4502,7 @@
       "slug": "minimax-m4-xhigh",
       "intelligence_index": 42,
       "cost_per_task": 1.81,
-      "median_output_tokens_per_second": 79,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-12-03"
     },
     {
@@ -4462,7 +4510,7 @@
       "slug": "ministral-3-14b",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 66,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-12-02"
     },
     {
@@ -4470,7 +4518,7 @@
       "slug": "ministral-3-3b",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 265,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-12-02"
     },
     {
@@ -4478,7 +4526,7 @@
       "slug": "ministral-3-8b",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 100,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-12-02"
     },
     {
@@ -4526,7 +4574,7 @@
       "slug": "mistral-large-3",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 85,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-12-02"
     },
     {
@@ -4534,7 +4582,7 @@
       "slug": "mistral-large-4",
       "intelligence_index": 26,
       "cost_per_task": 2.06,
-      "median_output_tokens_per_second": 96,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-29"
     },
     {
@@ -4542,7 +4590,7 @@
       "slug": "mistral-large-4-medium",
       "intelligence_index": 23,
       "cost_per_task": 1.41,
-      "median_output_tokens_per_second": 101,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-29"
     },
     {
@@ -4550,7 +4598,7 @@
       "slug": "mistral-large-4-preview",
       "intelligence_index": 25,
       "cost_per_task": 4.21,
-      "median_output_tokens_per_second": 94,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-06"
     },
     {
@@ -4566,7 +4614,7 @@
       "slug": "mistral-medium-3",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 47,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-05-07"
     },
     {
@@ -4582,7 +4630,7 @@
       "slug": "mistral-medium-3-5",
       "intelligence_index": 5,
       "cost_per_task": 1.04,
-      "median_output_tokens_per_second": 170,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-29"
     },
     {
@@ -4614,7 +4662,7 @@
       "slug": "mistral-small-3",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 73,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-01-30"
     },
     {
@@ -4630,7 +4678,7 @@
       "slug": "mistral-small-3-2",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 53,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-06-20"
     },
     {
@@ -4638,7 +4686,7 @@
       "slug": "mistral-small-4",
       "intelligence_index": 4,
       "cost_per_task": 0.0399,
-      "median_output_tokens_per_second": 151,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-03-16"
     },
     {
@@ -4646,7 +4694,7 @@
       "slug": "mistral-small-4-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 141,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-03-16"
     },
     {
@@ -4654,7 +4702,7 @@
       "slug": "mixtral-8x7b-instruct",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 27,
+      "median_output_tokens_per_second": null,
       "release_date": "2023-12-11"
     },
     {
@@ -4701,8 +4749,8 @@
       "name": "Muse Ember (Max)",
       "slug": "muse-ember",
       "intelligence_index": 36,
-      "cost_per_task": 0.14,
-      "median_output_tokens_per_second": 374,
+      "cost_per_task": 0.18,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-09"
     },
     {
@@ -4710,15 +4758,15 @@
       "slug": "muse-ember-1-1",
       "intelligence_index": 41,
       "cost_per_task": 0.0773,
-      "median_output_tokens_per_second": 357,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-12-08"
     },
     {
       "name": "Muse Ember (Xhigh)",
       "slug": "muse-ember-xhigh",
       "intelligence_index": 34,
-      "cost_per_task": 0.12,
-      "median_output_tokens_per_second": 347,
+      "cost_per_task": 0.15,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-09"
     },
     {
@@ -4726,7 +4774,7 @@
       "slug": "muse-glimmer",
       "intelligence_index": 6,
       "cost_per_task": 0.15,
-      "median_output_tokens_per_second": 98,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-10"
     },
     {
@@ -4742,7 +4790,7 @@
       "slug": "muse-spark-1-1",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 342,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-07-09"
     },
     {
@@ -4750,7 +4798,7 @@
       "slug": "muse-spark-1-2",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 345,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-05"
     },
     {
@@ -4758,7 +4806,7 @@
       "slug": "muse-spark-1-3",
       "intelligence_index": 37,
       "cost_per_task": 2.39,
-      "median_output_tokens_per_second": 153,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-02"
     },
     {
@@ -4766,7 +4814,7 @@
       "slug": "muse-spark-1-3-xhigh",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 248,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-02"
     },
     {
@@ -4774,7 +4822,7 @@
       "slug": "muse-spark-open",
       "intelligence_index": 25,
       "cost_per_task": 1.77,
-      "median_output_tokens_per_second": 221,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-15"
     },
     {
@@ -4782,7 +4830,7 @@
       "slug": "muse-wonder",
       "intelligence_index": 44,
       "cost_per_task": 6.95,
-      "median_output_tokens_per_second": 111,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-12"
     },
     {
@@ -4798,7 +4846,7 @@
       "slug": "muse-wonder-high",
       "intelligence_index": 41,
       "cost_per_task": 4.56,
-      "median_output_tokens_per_second": 102,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-12"
     },
     {
@@ -4854,7 +4902,7 @@
       "slug": "nemotron-3-5-lightning",
       "intelligence_index": 6,
       "cost_per_task": 0.24,
-      "median_output_tokens_per_second": 344,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-11"
     },
     {
@@ -4862,7 +4910,7 @@
       "slug": "nemotron-3-5-super-vl",
       "intelligence_index": 14,
       "cost_per_task": 0.51,
-      "median_output_tokens_per_second": 424,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-15"
     },
     {
@@ -4894,7 +4942,7 @@
       "slug": "north-mini-code",
       "intelligence_index": 3,
       "cost_per_task": 0,
-      "median_output_tokens_per_second": 312,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-06-09"
     },
     {
@@ -4902,7 +4950,7 @@
       "slug": "nova-2-0-lite",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 168,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-10-29"
     },
     {
@@ -4910,7 +4958,7 @@
       "slug": "nova-2-0-lite-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 178,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-10-29"
     },
     {
@@ -4918,7 +4966,7 @@
       "slug": "nova-2-0-lite-reasoning-low",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 156,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-10-29"
     },
     {
@@ -4926,7 +4974,7 @@
       "slug": "nova-2-0-lite-reasoning-medium",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 166,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-10-29"
     },
     {
@@ -4958,7 +5006,7 @@
       "slug": "nova-2-0-pro",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 114,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-11-27"
     },
     {
@@ -4966,7 +5014,7 @@
       "slug": "nova-2-0-pro-reasoning-low",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 116,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-11-27"
     },
     {
@@ -4974,7 +5022,7 @@
       "slug": "nova-2-0-pro-reasoning-medium",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 117,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-11-27"
     },
     {
@@ -4982,7 +5030,7 @@
       "slug": "nova-lite",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 172,
+      "median_output_tokens_per_second": null,
       "release_date": "2024-12-03"
     },
     {
@@ -4990,7 +5038,7 @@
       "slug": "nova-micro",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 281,
+      "median_output_tokens_per_second": null,
       "release_date": "2024-12-03"
     },
     {
@@ -5006,7 +5054,7 @@
       "slug": "nova-pro",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 125,
+      "median_output_tokens_per_second": null,
       "release_date": "2024-12-03"
     },
     {
@@ -5014,7 +5062,7 @@
       "slug": "nvidia-nemotron-3-nano-30b-a3b",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 353,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-12-15"
     },
     {
@@ -5022,7 +5070,7 @@
       "slug": "nvidia-nemotron-3-nano-30b-a3b-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 314,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-12-15"
     },
     {
@@ -5038,7 +5086,7 @@
       "slug": "nvidia-nemotron-3-super-120b-a12b",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 237,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-03-11"
     },
     {
@@ -5046,7 +5094,7 @@
       "slug": "nvidia-nemotron-3-ultra-550b-a55b",
       "intelligence_index": 12,
       "cost_per_task": 2.5,
-      "median_output_tokens_per_second": 264,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-06-04"
     },
     {
@@ -5054,7 +5102,7 @@
       "slug": "nvidia-nemotron-nano-12b-v2-vl",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 206,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-10-28"
     },
     {
@@ -5070,7 +5118,7 @@
       "slug": "nvidia-nemotron-nano-9b-v2",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 171,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-08-18"
     },
     {
@@ -5078,7 +5126,7 @@
       "slug": "nvidia-nemotron-nano-9b-v2-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 166,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-08-18"
     },
     {
@@ -5118,7 +5166,7 @@
       "slug": "o3",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 142,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-04-16"
     },
     {
@@ -5238,7 +5286,7 @@
       "slug": "phi-4",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 42,
+      "median_output_tokens_per_second": null,
       "release_date": "2024-12-12"
     },
     {
@@ -5246,7 +5294,7 @@
       "slug": "phi-4-mini",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 39,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-02-26"
     },
     {
@@ -5270,7 +5318,7 @@
       "slug": "quasar-1-2-358b",
       "intelligence_index": 23,
       "cost_per_task": 0.13,
-      "median_output_tokens_per_second": 155,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-07"
     },
     {
@@ -5326,7 +5374,7 @@
       "slug": "qwen2-5-72b-instruct",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 31,
+      "median_output_tokens_per_second": null,
       "release_date": "2024-09-19"
     },
     {
@@ -5398,7 +5446,7 @@
       "slug": "qwen3-14b-instruct",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 56,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-04-28"
     },
     {
@@ -5406,7 +5454,7 @@
       "slug": "qwen3-14b-instruct-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 47,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-04-28"
     },
     {
@@ -5422,7 +5470,7 @@
       "slug": "qwen3-235b-a22b-instruct-2507",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 56,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-07-21"
     },
     {
@@ -5446,7 +5494,7 @@
       "slug": "qwen3-30b-a3b-2507",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 47,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-07-29"
     },
     {
@@ -5462,7 +5510,7 @@
       "slug": "qwen3-30b-a3b-instruct",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 149,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-04-28"
     },
     {
@@ -5470,7 +5518,7 @@
       "slug": "qwen3-30b-a3b-instruct-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 119,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-04-28"
     },
     {
@@ -5478,7 +5526,7 @@
       "slug": "qwen3-32b-instruct",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 87,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-04-28"
     },
     {
@@ -5486,7 +5534,7 @@
       "slug": "qwen3-32b-instruct-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 30,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-04-28"
     },
     {
@@ -5542,7 +5590,7 @@
       "slug": "qwen3-5-122b-a10b",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 130,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-02-24"
     },
     {
@@ -5550,7 +5598,7 @@
       "slug": "qwen3-5-122b-a10b-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 140,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-02-24"
     },
     {
@@ -5558,7 +5606,7 @@
       "slug": "qwen3-5-27b",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 23,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-02-24"
     },
     {
@@ -5566,7 +5614,7 @@
       "slug": "qwen3-5-27b-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 22,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-02-24"
     },
     {
@@ -5590,7 +5638,7 @@
       "slug": "qwen3-5-35b-a3b",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 155,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-02-24"
     },
     {
@@ -5598,7 +5646,7 @@
       "slug": "qwen3-5-35b-a3b-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 169,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-02-24"
     },
     {
@@ -5606,7 +5654,7 @@
       "slug": "qwen3-5-397b-a17b",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 58,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-02-16"
     },
     {
@@ -5614,7 +5662,7 @@
       "slug": "qwen3-5-397b-a17b-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 58,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-02-16"
     },
     {
@@ -5638,7 +5686,7 @@
       "slug": "qwen3-5-9b",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 59,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-03-02"
     },
     {
@@ -5646,7 +5694,7 @@
       "slug": "qwen3-5-9b-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 158,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-03-02"
     },
     {
@@ -5654,7 +5702,7 @@
       "slug": "qwen3-5-omni-flash",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 21,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-03-30"
     },
     {
@@ -5662,7 +5710,7 @@
       "slug": "qwen3-5-omni-plus",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 72,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-03-30"
     },
     {
@@ -5670,7 +5718,7 @@
       "slug": "qwen3-6-27b",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 54,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-22"
     },
     {
@@ -5678,7 +5726,7 @@
       "slug": "qwen3-6-27b-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 55,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-22"
     },
     {
@@ -5686,7 +5734,7 @@
       "slug": "qwen3-6-35b-a3b",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 93,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-16"
     },
     {
@@ -5694,7 +5742,7 @@
       "slug": "qwen3-6-35b-a3b-non-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 103,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-16"
     },
     {
@@ -5710,7 +5758,7 @@
       "slug": "qwen3-6-plus",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 56,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-02"
     },
     {
@@ -5718,7 +5766,7 @@
       "slug": "qwen3-7-max",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 189,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-05-19"
     },
     {
@@ -5726,7 +5774,7 @@
       "slug": "qwen3-7-plus",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 59,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-06-01"
     },
     {
@@ -5734,7 +5782,7 @@
       "slug": "qwen3-8-2-4t-a95b",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 43,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-12"
     },
     {
@@ -5742,7 +5790,7 @@
       "slug": "qwen3-8-27b",
       "intelligence_index": 20,
       "cost_per_task": 3.53,
-      "median_output_tokens_per_second": 68,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-14"
     },
     {
@@ -5750,7 +5798,7 @@
       "slug": "qwen3-8-27b-low",
       "intelligence_index": 16,
       "cost_per_task": 1.91,
-      "median_output_tokens_per_second": 73,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-14"
     },
     {
@@ -5758,7 +5806,7 @@
       "slug": "qwen3-8-27b-medium",
       "intelligence_index": 18,
       "cost_per_task": 2.51,
-      "median_output_tokens_per_second": 76,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-14"
     },
     {
@@ -5766,7 +5814,7 @@
       "slug": "qwen3-8-27b-non-reasoning",
       "intelligence_index": 10,
       "cost_per_task": 4.63,
-      "median_output_tokens_per_second": 66,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-14"
     },
     {
@@ -5774,7 +5822,7 @@
       "slug": "qwen3-8-flash-next",
       "intelligence_index": 28,
       "cost_per_task": 0.57,
-      "median_output_tokens_per_second": 89,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-26"
     },
     {
@@ -5782,7 +5830,7 @@
       "slug": "qwen3-8-max",
       "intelligence_index": 34,
       "cost_per_task": 10.03,
-      "median_output_tokens_per_second": 43,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-02"
     },
     {
@@ -5790,7 +5838,7 @@
       "slug": "qwen3-8-max-0803",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 41,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-03"
     },
     {
@@ -5814,7 +5862,7 @@
       "slug": "qwen3-coder-30b-a3b-instruct",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 213,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-07-31"
     },
     {
@@ -5822,7 +5870,7 @@
       "slug": "qwen3-coder-480b-a35b-instruct",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 102,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-07-22"
     },
     {
@@ -5830,7 +5878,7 @@
       "slug": "qwen3-coder-next",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 70,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-02-03"
     },
     {
@@ -5870,7 +5918,7 @@
       "slug": "qwen3-next-80b-a3b-instruct",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 173,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-09-11"
     },
     {
@@ -5886,7 +5934,7 @@
       "slug": "qwen3-omni-30b-a3b-instruct",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 96,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-09-22"
     },
     {
@@ -5894,7 +5942,7 @@
       "slug": "qwen3-omni-30b-a3b-reasoning",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 102,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-09-22"
     },
     {
@@ -5902,7 +5950,7 @@
       "slug": "qwen3-vl-235b-a22b-instruct",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 44,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-09-23"
     },
     {
@@ -5982,7 +6030,31 @@
       "slug": "qwen4-35b-a3b",
       "intelligence_index": 25,
       "cost_per_task": 0.55,
-      "median_output_tokens_per_second": 114,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-04"
+    },
+    {
+      "name": "Qwen4 35B A3B (High)",
+      "slug": "qwen4-35b-a3b-high",
+      "intelligence_index": 23,
+      "cost_per_task": 0.41,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-04"
+    },
+    {
+      "name": "Qwen4 35B A3B (Low)",
+      "slug": "qwen4-35b-a3b-low",
+      "intelligence_index": 23,
+      "cost_per_task": 0.39,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-04"
+    },
+    {
+      "name": "Qwen4 35B A3B (Non-reasoning)",
+      "slug": "qwen4-35b-a3b-non-reasoning",
+      "intelligence_index": 14,
+      "cost_per_task": 0.65,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-12-04"
     },
     {
@@ -5990,7 +6062,7 @@
       "slug": "qwen4-max",
       "intelligence_index": 43,
       "cost_per_task": 3.27,
-      "median_output_tokens_per_second": 87,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-16"
     },
     {
@@ -6014,7 +6086,7 @@
       "slug": "reflection-beam",
       "intelligence_index": 18,
       "cost_per_task": 0.28,
-      "median_output_tokens_per_second": 391,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-10-16"
     },
     {
@@ -6030,7 +6102,7 @@
       "slug": "reka-flash-3",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 153,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-03-10"
     },
     {
@@ -6062,7 +6134,7 @@
       "slug": "sarvam-105b",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 333,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-03-06"
     },
     {
@@ -6086,7 +6158,7 @@
       "slug": "seed-oss-36b-instruct",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 41,
+      "median_output_tokens_per_second": null,
       "release_date": "2025-08-20"
     },
     {
@@ -6102,7 +6174,7 @@
       "slug": "solar-mini-4-5",
       "intelligence_index": 24,
       "cost_per_task": 1.02,
-      "median_output_tokens_per_second": 273,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-12-08"
     },
     {
@@ -6110,7 +6182,7 @@
       "slug": "solar-mini4",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 312,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-22"
     },
     {
@@ -6174,7 +6246,7 @@
       "slug": "solar-pro4",
       "intelligence_index": 14,
       "cost_per_task": 1.33,
-      "median_output_tokens_per_second": 240,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-08-06"
     },
     {
@@ -6214,7 +6286,7 @@
       "slug": "step-3-5-flash",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 121,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-04-02"
     },
     {
@@ -6222,7 +6294,7 @@
       "slug": "step-3-5-flash-0202",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 126,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-02-02"
     },
     {
@@ -6230,7 +6302,7 @@
       "slug": "step-3-7-flash",
       "intelligence_index": null,
       "cost_per_task": null,
-      "median_output_tokens_per_second": 193,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-05-29"
     },
     {
@@ -6246,7 +6318,7 @@
       "slug": "step-5",
       "intelligence_index": 40,
       "cost_per_task": 1.48,
-      "median_output_tokens_per_second": 141,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-30"
     },
     {
@@ -6254,7 +6326,7 @@
       "slug": "step-5-preview",
       "intelligence_index": 29,
       "cost_per_task": 3.94,
-      "median_output_tokens_per_second": 113,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-09-18"
     },
     {
@@ -6262,7 +6334,7 @@
       "slug": "tencent-hy4",
       "intelligence_index": 35,
       "cost_per_task": 1.03,
-      "median_output_tokens_per_second": 107,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-03"
     },
     {
@@ -6270,7 +6342,7 @@
       "slug": "tencent-hy4-flash",
       "intelligence_index": 24,
       "cost_per_task": 0.0562,
-      "median_output_tokens_per_second": 174,
+      "median_output_tokens_per_second": null,
       "release_date": "2026-11-16"
     },
     {
