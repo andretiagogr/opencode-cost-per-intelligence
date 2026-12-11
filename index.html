@@ -713,7 +713,11 @@ function tableRows(){
   );
 }
 function pareto(rows, ck){
-  const sorted = rows.filter(r=>r[ck] > 0).sort((a,b)=>a[ck]-b[ck]);
+  // Zero-cost rows (free/unlimited models) are on the frontier too: they are plotted
+  // clamped to the axis edge by px(), so the line can start there. Ties on cost go
+  // to the smarter row, which then dominates the rest at that cost.
+  const sorted = rows.filter(r=>isFinite(r[ck]) && r[ck] >= 0)
+    .sort((a,b)=>a[ck]-b[ck] || b.intelligence_index-a.intelligence_index);
   const out=[]; let bestII=-Infinity;
   for(const r of sorted){ if(r.intelligence_index > bestII){ out.push(r); bestII=r.intelligence_index; } }
   return out;
@@ -745,13 +749,13 @@ function shortName(name){
 function notablePoints(cands, ck){
   const chosen = new Map();
   const add = c => { if(c && !chosen.has(c.r.slug)) chosen.set(c.r.slug, c); };
-  const within = cands.filter(c=>c.r[ck] > 0 && isFinite(c.r[ck]));
+  const within = cands.filter(c=>c.r[ck] >= 0 && isFinite(c.r[ck]));
   const value = c => c.r[ck] / c.r.intelligence_index;
   add(within.slice().sort((a,b)=>value(a)-value(b))[0]);                      // best value
   add(cands.slice().sort((a,b)=>b.r.intelligence_index-a.r.intelligence_index)[0]); // smartest
   add(within.slice().sort((a,b)=>a.r[ck]-b.r[ck])[0]);                        // cheapest
   add(within.slice().sort((a,b)=>b.r[ck]-a.r[ck])[0]);                        // priciest
-  const frontier = [], sorted = within.slice().sort((a,b)=>a.r[ck]-b.r[ck]);
+  const frontier = [], sorted = within.slice().sort((a,b)=>a.r[ck]-b.r[ck] || b.r.intelligence_index-a.r.intelligence_index);
   let bestII = -Infinity;
   for(const c of sorted) if(c.r.intelligence_index > bestII){ frontier.push(c); bestII = c.r.intelligence_index; }
   const step = Math.max(1, Math.ceil(frontier.length / 6));
