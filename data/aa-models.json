@@ -6090,6 +6090,14 @@
       "release_date": "2026-10-16"
     },
     {
+      "name": "Beam 2.0 (Pre-RL Checkpoint)",
+      "slug": "reflection-beam-2-0-pre-rl-checkpoint",
+      "intelligence_index": 31,
+      "cost_per_task": null,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-11"
+    },
+    {
       "name": "Reka Flash (Sep '24)",
       "slug": "reka-flash",
       "intelligence_index": null,
