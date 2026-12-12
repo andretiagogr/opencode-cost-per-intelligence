@@ -1,9 +1,9 @@
 {
   "intelligence_index_version": 5,
   "plan_price": 10.0,
-  "snapshot_date": "2026-12-12",
-  "aa_snapshot_date": "2026-12-12",
-  "build_date": "2026-12-11",
+  "snapshot_date": "2026-12-13",
+  "aa_snapshot_date": "2026-12-13",
+  "build_date": "2026-12-12",
   "rows": [
     {
       "name": "Command A+",

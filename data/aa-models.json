@@ -4938,6 +4938,14 @@
       "release_date": "2026-06-02"
     },
     {
+      "name": "Nex N3-Flash-Preview (max)",
+      "slug": "nex-n3-flash-preview",
+      "intelligence_index": 30,
+      "cost_per_task": null,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-11"
+    },
+    {
       "name": "North Mini Code",
       "slug": "north-mini-code",
       "intelligence_index": 3,
