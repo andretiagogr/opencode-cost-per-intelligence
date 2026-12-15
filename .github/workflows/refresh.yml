@@ -2,7 +2,7 @@ name: refresh-data
 
 on:
   schedule:
-    - cron: '23 3 * * *' # 03:23 UTC = 11:23 Asia/Taipei, daily
+    - cron: '23 */6 * * *' # every 6h at :23 UTC; AA/Go publish through the day, not just overnight
   workflow_dispatch:
 
 permissions:
@@ -31,7 +31,7 @@ jobs:
           else
             echo 'AA_API_KEY is not set; keeping data/aa-models.json as committed.'
           fi
-          python scripts/fetch_go.py
+          python scripts/fetch_go.py || echo 'go.md refresh failed; keeping committed snapshot (build.py supplements from the endpoint snapshot)'
           python scripts/fetch_go_models.py || echo 'go-models refresh failed; keeping committed snapshot'
           python build.py
 

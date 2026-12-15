@@ -14,7 +14,7 @@
     "contributor": false,
     "limited_regions": false
   },
-  "DeepSeek V4.1 Flash 1017": {
+  "DeepSeek V4.1 Flash 1214 New": {
     "limit": 100.0,
     "contributor": false,
     "limited_regions": false
@@ -59,7 +59,7 @@
     "contributor": false,
     "limited_regions": false
   },
-  "Hy4 flash New": {
+  "Hy4 flash": {
     "limit": 100.0,
     "contributor": false,
     "limited_regions": false
@@ -109,6 +109,11 @@
     "contributor": false,
     "limited_regions": false
   },
+  "Muse Ember 1.1 Free New": {
+    "limit": null,
+    "contributor": false,
+    "limited_regions": true
+  },
   "Muse Spark 1.2": {
     "limit": 60.0,
     "contributor": true,
@@ -147,6 +152,6 @@
   "SubQ Savant 1.4 Free New": {
     "limit": null,
     "contributor": false,
-    "limited_regions": false
+    "limited_regions": true
   }
 }

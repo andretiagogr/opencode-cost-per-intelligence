@@ -66,14 +66,16 @@ def loose_key(name):
             return norm(s)
         s = t.strip()
 
-def endpoint_free_models():
-    """Endpoint-only free chat models missing from go.md, as unlimited Go entries.
+def endpoint_models():
+    """Endpoint chat models missing from go.md, with the endpoint's Go allowance.
 
-    go.md (what fetch_go.py parses into go-limits.json) lags the models endpoint: Beam,
-    Iceman and SubQ Savant are listed there with ∞, but Muse Ember 1.1 Free — endpoint
-    since 2026-12-10, price $0, go.monthly_usage null, i.e. the same unlimited signature —
-    has no row at all, so build.py classified it 'AA provider'. Supplement go-limits from
-    the endpoint snapshot fetch_go_models.py commits daily; go.md entries always win.
+    go.md (what fetch_go.py parses into go-limits.json) lags the models endpoint on
+    launches and renames: Muse Ember 1.1 Free was endpoint-only from 2026-12-10 (go.md
+    caught up 2026-12-15) and DeepSeek V4.1 Flash was renamed 1017 -> 1214 in the
+    endpoint on 2026-12-14 while go.md kept the old name for a day. Either lag silently
+    demoted the model to 'AA provider' until a manual fix. Supplement go-limits from
+    the endpoint snapshot fetch_go_models.py commits; go.md entries always win, and a
+    null monthly_usage means unlimited, as in go.md's ∞.
     """
     path = os.path.join(BASE, 'data', 'go-models.json')
     if not os.path.exists(path):
@@ -84,21 +86,23 @@ def endpoint_free_models():
     for x in data.get('data', []):
         if x.get('type') != 'chat':
             continue
-        go = x.get('go') or {}
-        if go.get('monthly_usage') is not None:
-            continue
-        text = ((x.get('cost') or {}).get('text') or {})
-        if (text.get('input') or {}).get('price') != 0 or (text.get('output') or {}).get('price') != 0:
-            continue
         name = x.get('name')
         if not name or loose_key(name) in known:
             continue
-        out[name] = {'limit': None, 'contributor': bool(go.get('training')),
+        go = x.get('go') or {}
+        usage = go.get('monthly_usage')
+        if isinstance(usage, dict):
+            limit = usage.get('go')
+            if limit is None:
+                continue
+        else:
+            limit = None
+        out[name] = {'limit': limit, 'contributor': bool(go.get('training')),
                      'limited_regions': go.get('limited_regions')}
-        print(f'go: {name!r} not in go.md; endpoint free model -> Go (unlimited)', file=sys.stderr)
+        print(f'go: {name!r} not in go.md; endpoint model -> Go (limit {limit})', file=sys.stderr)
     return out
 
-GO = {**endpoint_free_models(), **GO}
+GO = {**endpoint_models(), **GO}
 
 go_norm = {norm(k): (k, go_value(v)) for k, v in GO.items()}
 

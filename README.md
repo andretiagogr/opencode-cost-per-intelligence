@@ -94,11 +94,17 @@ output by output %, and input splits into fresh and cached by the cache-hit rate
 secret for AA scores. The scheduled workflow skips the AA fetch and rebuilds from the
 committed snapshot when the secret is absent, so a fork without the secret keeps working.
 
-The Action also runs `python scripts/fetch_go_models.py` daily, so `data/go-models.json`
-stays current. The Go costs table fetches prices and allowances live on load and caches
+The Action runs every 6 hours and also runs `python scripts/fetch_go_models.py`, so
+`data/go-models.json` stays current. The Go costs table fetches prices and allowances live on load and caches
 them for an hour, falling back to that file when the endpoint is unreachable; allowances
 are applied live in the browser. `build.py` reads the file's reasoning efforts to mark a
-score as an upper bound when AA has not measured the effort Go sells.
+score as an upper bound when AA has not measured the effort Go sells, and supplements
+`go-limits.json` from the endpoint snapshot for chat models the endpoint lists before
+go.md does — go.md lagged Muse Ember 1.1 Free by five days and the DeepSeek V4.1 Flash
+1017 → 1214 rename by a day, either of which silently demoted the model to "AA provider".
+A new model still appears only once AA has published its score in the free API *and* it
+can be matched to a Go listing, so the first day after a launch depends on both
+upstreams having published; the 6-hourly runs keep that lag to hours after they do.
 
 To refresh the fallback by hand, run `python scripts/fetch_go_models.py`.
 
