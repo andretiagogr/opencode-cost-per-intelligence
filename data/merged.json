@@ -1,8 +1,8 @@
 {
   "intelligence_index_version": 5,
   "plan_price": 10.0,
-  "snapshot_date": "2026-12-16",
-  "aa_snapshot_date": "2026-12-16",
+  "snapshot_date": "2026-12-17",
+  "aa_snapshot_date": "2026-12-17",
   "build_date": "2026-12-16",
   "rows": [
     {
@@ -148,7 +148,7 @@
     },
     {
       "name": "Muse Spark 1.3 (Max)",
-      "label": "Muse Spark 1.3 · Contributor",
+      "label": "Muse Spark 1.3 (Max) · Contributor",
       "slug": "muse-spark-1-3-contributor",
       "intelligence_index": 37,
       "aa_cost_per_task": 2.39,
@@ -165,10 +165,7 @@
       "pricing_mode": "go-contributor",
       "median_output_tokens_per_second": null,
       "release_date": "2026-09-02",
-      "go_contributor": true,
-      "score_upper_bound": true,
-      "score_effort": "max",
-      "go_max_effort": "xhigh"
+      "go_contributor": true
     },
     {
       "name": "MiMo-V2.6-Flash",
