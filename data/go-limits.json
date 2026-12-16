@@ -109,8 +109,8 @@
     "contributor": false,
     "limited_regions": false
   },
-  "Muse Ember 1.1 Free New": {
-    "limit": null,
+  "Muse Ember 1.1 New": {
+    "limit": 60.0,
     "contributor": false,
     "limited_regions": true
   },

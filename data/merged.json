@@ -3,7 +3,7 @@
   "plan_price": 10.0,
   "snapshot_date": "2026-12-16",
   "aa_snapshot_date": "2026-12-16",
-  "build_date": "2026-12-15",
+  "build_date": "2026-12-16",
   "rows": [
     {
       "name": "Command A+",
@@ -66,26 +66,6 @@
       "release_date": "2026-12-03"
     },
     {
-      "name": "Muse Ember 1.1 (Max)",
-      "label": "Muse Ember 1.1 Free New",
-      "slug": "muse-ember-1-1-go-unlimited",
-      "intelligence_index": 41,
-      "aa_cost_per_task": 0.0773,
-      "aa_cost_per_task_standard": 0.0773,
-      "aa_cost_per_task_used": 0.0773,
-      "go_model": "Muse Ember 1.1 Free New",
-      "go_monthly_limit": null,
-      "go_limited_regions": true,
-      "go_effective_cost_per_task": 0,
-      "cost_per_intelligence_point": 0.0,
-      "intelligence_per_dollar": null,
-      "monthly_task_capacity": null,
-      "cost_source": "Go (unlimited)",
-      "pricing_mode": "go-unlimited",
-      "median_output_tokens_per_second": null,
-      "release_date": "2026-12-08"
-    },
-    {
       "name": "North Mini Code",
       "label": "North Mini Code",
       "slug": "north-mini-code",
@@ -125,6 +105,26 @@
       "median_output_tokens_per_second": null,
       "release_date": "2026-10-16",
       "go_contributor": true
+    },
+    {
+      "name": "Muse Ember 1.1 (Max)",
+      "label": "Muse Ember 1.1 (Max)",
+      "slug": "muse-ember-1-1",
+      "intelligence_index": 41,
+      "aa_cost_per_task": 0.0773,
+      "aa_cost_per_task_standard": 0.0773,
+      "aa_cost_per_task_used": 0.0773,
+      "go_model": "Muse Ember 1.1 New",
+      "go_monthly_limit": 60.0,
+      "go_limited_regions": true,
+      "go_effective_cost_per_task": 0.012883333333333332,
+      "cost_per_intelligence_point": 0.00031422764227642273,
+      "intelligence_per_dollar": 3182.4062095730924,
+      "monthly_task_capacity": 776.196636481242,
+      "cost_source": "Go",
+      "pricing_mode": "go-standard",
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-08"
     },
     {
       "name": "GPT-6 Luna (Low)",
@@ -230,26 +230,6 @@
       "pricing_mode": "go-standard",
       "median_output_tokens_per_second": null,
       "release_date": "2026-09-22"
-    },
-    {
-      "name": "Muse Ember 1.1 (Max)",
-      "label": "Muse Ember 1.1 (Max)",
-      "slug": "muse-ember-1-1",
-      "intelligence_index": 41,
-      "aa_cost_per_task": 0.0773,
-      "aa_cost_per_task_standard": 0.0773,
-      "aa_cost_per_task_used": 0.0773,
-      "go_model": null,
-      "go_monthly_limit": null,
-      "go_limited_regions": null,
-      "go_effective_cost_per_task": 0.0773,
-      "cost_per_intelligence_point": 0.0018853658536585364,
-      "intelligence_per_dollar": 530.4010349288487,
-      "monthly_task_capacity": null,
-      "cost_source": "AA provider",
-      "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": null,
-      "release_date": "2026-12-08"
     },
     {
       "name": "DeepSeek V4.1 Flash 1214 (Max)",
@@ -2003,6 +1983,26 @@
       "release_date": "2026-11-23"
     },
     {
+      "name": "Gemma 4 26B A4B (Reasoning)",
+      "label": "Gemma 4 26B A4B (Reasoning)",
+      "slug": "gemma-4-26b-a4b",
+      "intelligence_index": 4,
+      "aa_cost_per_task": 0.15,
+      "aa_cost_per_task_standard": 0.15,
+      "aa_cost_per_task_used": 0.15,
+      "go_model": null,
+      "go_monthly_limit": null,
+      "go_limited_regions": null,
+      "go_effective_cost_per_task": 0.15,
+      "cost_per_intelligence_point": 0.0375,
+      "intelligence_per_dollar": 26.666666666666668,
+      "monthly_task_capacity": null,
+      "cost_source": "AA provider",
+      "pricing_mode": "aa-standard",
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-04-02"
+    },
+    {
       "name": "Inkling 2 Small",
       "label": "Inkling 2 Small",
       "slug": "inkling-2-small",
@@ -2041,26 +2041,6 @@
       "pricing_mode": "aa-standard",
       "median_output_tokens_per_second": null,
       "release_date": "2026-09-28"
-    },
-    {
-      "name": "Gemma 4 26B A4B (Reasoning)",
-      "label": "Gemma 4 26B A4B (Reasoning)",
-      "slug": "gemma-4-26b-a4b",
-      "intelligence_index": 4,
-      "aa_cost_per_task": 0.16,
-      "aa_cost_per_task_standard": 0.16,
-      "aa_cost_per_task_used": 0.16,
-      "go_model": null,
-      "go_monthly_limit": null,
-      "go_limited_regions": null,
-      "go_effective_cost_per_task": 0.16,
-      "cost_per_intelligence_point": 0.04,
-      "intelligence_per_dollar": 25.0,
-      "monthly_task_capacity": null,
-      "cost_source": "AA provider",
-      "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": null,
-      "release_date": "2026-04-02"
     },
     {
       "name": "Nemotron 3.5 Lightning",
