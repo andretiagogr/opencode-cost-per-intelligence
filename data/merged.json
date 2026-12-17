@@ -1,8 +1,8 @@
 {
   "intelligence_index_version": 5,
   "plan_price": 10.0,
-  "snapshot_date": "2026-12-17",
-  "aa_snapshot_date": "2026-12-17",
+  "snapshot_date": "2026-12-18",
+  "aa_snapshot_date": "2026-12-18",
   "build_date": "2026-12-17",
   "rows": [
     {
@@ -1033,6 +1033,26 @@
       "release_date": "2026-10-23"
     },
     {
+      "name": "Mistral 5 Nano (Max)",
+      "label": "Mistral 5 Nano (Max)",
+      "slug": "mistral-5-0-nano",
+      "intelligence_index": 36,
+      "aa_cost_per_task": 0.48,
+      "aa_cost_per_task_standard": 0.48,
+      "aa_cost_per_task_used": 0.48,
+      "go_model": null,
+      "go_monthly_limit": null,
+      "go_limited_regions": null,
+      "go_effective_cost_per_task": 0.48,
+      "cost_per_intelligence_point": 0.013333333333333332,
+      "intelligence_per_dollar": 75.0,
+      "monthly_task_capacity": null,
+      "cost_source": "AA provider",
+      "pricing_mode": "aa-standard",
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-17"
+    },
+    {
       "name": "DeepSeek V4 Pro 0813 (High)",
       "label": "DeepSeek V4 Pro 0813 (High) · Off-peak",
       "slug": "deepseek-v4-pro-high-offpeak",
@@ -1394,6 +1414,26 @@
       "pricing_mode": "aa-standard",
       "median_output_tokens_per_second": null,
       "release_date": "2026-11-18"
+    },
+    {
+      "name": "Mistral 5 Flash (Max)",
+      "label": "Mistral 5 Flash (Max)",
+      "slug": "mistral-5-0-flash",
+      "intelligence_index": 40,
+      "aa_cost_per_task": 0.83,
+      "aa_cost_per_task_standard": 0.83,
+      "aa_cost_per_task_used": 0.83,
+      "go_model": null,
+      "go_monthly_limit": null,
+      "go_limited_regions": null,
+      "go_effective_cost_per_task": 0.83,
+      "cost_per_intelligence_point": 0.020749999999999998,
+      "intelligence_per_dollar": 48.19277108433735,
+      "monthly_task_capacity": null,
+      "cost_source": "AA provider",
+      "pricing_mode": "aa-standard",
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-17"
     },
     {
       "name": "Claude Haiku 5.5 (Xhigh)",
