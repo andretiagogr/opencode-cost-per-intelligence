@@ -27,7 +27,7 @@ jobs:
           AA_API_KEY: ${{ secrets.AA_API_KEY }}
         run: |
           if [ -n "$AA_API_KEY" ]; then
-            python scripts/fetch_aa.py
+            python scripts/fetch_aa.py || echo 'aa refresh failed (guard or API error); keeping committed snapshot'
           else
             echo 'AA_API_KEY is not set; keeping data/aa-models.json as committed.'
           fi

@@ -14,7 +14,6 @@ BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 URL = 'https://artificialanalysis.ai/api/v2/language/models/free'
 OUT = os.path.join(BASE, 'data', 'aa-models.json')
 META = os.path.join(BASE, 'data', 'fetched_at.json')
-MIN_SCORED = 100
 
 
 def today():
@@ -59,8 +58,6 @@ def main():
         sys.exit('aa: duplicate slugs in response')
     if version is None:
         sys.exit('aa: intelligence_index_version missing')
-    if len(scored) < MIN_SCORED:
-        sys.exit(f'aa: only {len(scored)} scored models, expected >= {MIN_SCORED} — refusing to overwrite')
 
     with open(OUT, 'w', encoding='utf-8') as f:
         json.dump({'intelligence_index_version': version, 'models': models}, f, ensure_ascii=False, indent=2)

@@ -107,6 +107,26 @@
       "go_contributor": true
     },
     {
+      "name": "Tencent Hy4 Flash",
+      "label": "Tencent Hy4 Flash",
+      "slug": "tencent-hy4-flash",
+      "intelligence_index": 24,
+      "aa_cost_per_task": 0.0562,
+      "aa_cost_per_task_standard": 0.0562,
+      "aa_cost_per_task_used": 0.0562,
+      "go_model": "Hy4 flash",
+      "go_monthly_limit": 100.0,
+      "go_limited_regions": false,
+      "go_effective_cost_per_task": 0.00562,
+      "cost_per_intelligence_point": 0.00023416666666666668,
+      "intelligence_per_dollar": 4270.462633451957,
+      "monthly_task_capacity": 1779.3594306049822,
+      "cost_source": "Go",
+      "pricing_mode": "go-standard",
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-11-16"
+    },
+    {
       "name": "Muse Ember 1.1 (Max)",
       "label": "Muse Ember 1.1 (Max)",
       "slug": "muse-ember-1-1",
@@ -248,26 +268,6 @@
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-14",
       "deepseek_variant": "peak"
-    },
-    {
-      "name": "Tencent Hy4 Flash",
-      "label": "Tencent Hy4 Flash",
-      "slug": "tencent-hy4-flash",
-      "intelligence_index": 24,
-      "aa_cost_per_task": 0.0562,
-      "aa_cost_per_task_standard": 0.0562,
-      "aa_cost_per_task_used": 0.0562,
-      "go_model": null,
-      "go_monthly_limit": null,
-      "go_limited_regions": null,
-      "go_effective_cost_per_task": 0.0562,
-      "cost_per_intelligence_point": 0.002341666666666667,
-      "intelligence_per_dollar": 427.0462633451957,
-      "monthly_task_capacity": null,
-      "cost_source": "AA provider",
-      "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": null,
-      "release_date": "2026-11-16"
     },
     {
       "name": "GPT-6.1 Terra (Low)",

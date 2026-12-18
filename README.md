@@ -36,8 +36,11 @@ Fork of [xhang1108/opencode-cost-per-intelligence](https://github.com/xhang1108/
   model names and shows each model's own effort chips, so a variant can be re-enabled one
   model at a time; Enable all, Disable all and Auto cover the rest. Auto is recomputed when
   the Go / All / AA source or the Go / Original price changes, and both charts follow it.
-  Rows Auto hides only stay out of the Per task view: the Go chart still reads their AA
-  scores, and falls back to the next effort run only when you hide a variant yourself.
+  The Per 1M tokens tab follows the same selection: its table and Go chart show a
+  model's best enabled run, DeepSeek Peak and Off-peak rows follow their own chips
+  (so Auto drops the Peak twin there too), and Disable all empties it. AA-provider
+  twins of a Go row (standard vs Contributor/unlimited) never supply a Per 1M score —
+  the Go row is the counterpart, so hiding its chip hides the Per 1M row.
 - **Pareto frontier.** The dashed orange line is drawn from every row of the current source,
   not just the visible ones, and carries its own "Pareto frontier" label on both charts. It
   therefore stays on the chart while variants are hidden, including with every model

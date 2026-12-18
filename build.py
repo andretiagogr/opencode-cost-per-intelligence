@@ -134,6 +134,10 @@ GO_ALIASES = {
     'beam10': ('Beam New', 'Beam Free'),
     # AA Tencent Hy4 / Go Hy4 — canonical tencent/hy4 (release 2026-11-03/04)
     'tencenthy4': ('Hy4', 'Hy4 New'),
+    # AA Tencent Hy4 Flash / Go Hy4 flash — no shared prefix, so without this the
+    # Go row is missing entirely (Per-1M could only rescue its score from the AA row,
+    # and the Per-task Go view / model chips never showed it)
+    'tencenthy4flash': ('Hy4 flash',),
     # AA still lists the preview name after Go promoted the model to "New"
     'step5preview': ('Step 5 New', 'Step 5 Preview'),
 }

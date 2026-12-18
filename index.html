@@ -1871,16 +1871,30 @@ function renderFoot(){
   renderFootNotes();
   renderFootMeta();
 }
+// Per-1M rows are endpoint models, split by price variant (DeepSeek Peak/Off-peak).
+// The II lookup must therefore be variant-aware — merged DeepSeek rows carry
+// deepseek_variant, endpoint rows carry variant ('Peak'/'Off-peak') — or hiding the
+// Peak chip leaves both rows scored from the Off-peak twin and vice versa. It must
+// also skip AA-provider twins of a Go row (Muse Spark standard vs Contributor,
+// Muse Ember standard vs Go unlimited): those rows share the base name, so without
+// this, hiding the Go twin's chip still leaves the AA twin feeding the score.
+function goVariantBucket(variant){
+  return variant === 'peak' || variant === 'Peak' ? 'peak'
+    : variant === 'off-peak' || variant === 'Off-peak' ? 'offpeak' : '';
+}
 function goIIMap(includeHidden){
   const map = new Map();
   if(!data) return map;
+  const goBases = new Set(data.rows.filter(isGo).map(r=>baseName(r.name)));
   const add = (key, r) => {
     if(!key) return;
-    const cur = map.get(key);
-    if(!cur || r.intelligence_index > cur.intelligence_index) map.set(key, r);
+    const k = goVariantBucket(r.deepseek_variant) + '|' + normKey(key);
+    const cur = map.get(k);
+    if(!cur || r.intelligence_index > cur.intelligence_index) map.set(k, r);
   };
   for(const r of data.rows){
     if(!includeHidden && reasoningHides(r)) continue;   // final enabled set: hand-hidden rows and Auto
+    if(!isGo(r) && goBases.has(baseName(r.name))) continue;   // AA twin of a Go row: the Go row is the counterpart
     add(normKey(r.go_model), r);
     add(normKey(trimGoTier(r.go_model)), r);   // go.md "Hy4 New" / endpoint "Hy4"
     add(normKey((r.name || '').replace(/\s*\([^)]*\)\s*$/, '')), r);
@@ -1888,16 +1902,20 @@ function goIIMap(includeHidden){
   }
   return map;
 }
-function lookupGoII(lookup, name){
+function lookupGoII(lookup, name, variant){
   if(!lookup) return null;
-  let row = lookup.get(normKey(name)) || null;
-  if(!row) row = lookup.get(normKey(trimGoTier(name))) || null;
-  if(!row) row = lookup.get(normKey(name.replace(/\s*\([^)]*\)\s*$/, ''))) || null;
+  const bucket = goVariantBucket(variant);
+  const get = key => lookup.get(bucket + '|' + normKey(key)) || null;
+  let row = get(name);
+  if(!row) row = get(trimGoTier(name));
+  if(!row) row = get(name.replace(/\s*\([^)]*\)\s*$/, ''));
   if(!row){
     const k = normKey(name);
     if(k.length >= 4){
       for(const [key, v] of lookup){
-        if(key.length >= 4 && (key.endsWith(k) || k.endsWith(key))){ row = v; break; }
+        const [b, nk] = key.split('|');
+        if(b !== bucket || !nk || nk.length < 4) continue;
+        if(nk.endsWith(k) || k.endsWith(nk)){ row = v; break; }
       }
     }
   }
@@ -1916,6 +1934,7 @@ function goComputedRows(){
   const allLookup = data ? goIIMap(true) : null;
   const rows = [];
   for(const r of goData || []){
+    if(disableAllModels) continue;   // Disable all hides every Per-1M row, scored or not, any source
     if(!showFree && r.free) continue;
     if(zdrOnly && r.zdr === false) continue;
     if(query && !r.name.toLowerCase().includes(query)) continue;
@@ -1926,11 +1945,11 @@ function goComputedRows(){
     const blocks = limit && cost > 0 ? limit / cost : null;
     const maxTok = limit && blend > 0 ? limit / blend * 1e6 : null;
     const subCost = limit ? cost / limit * plan.price : (r.free ? 0 : null);
-    const iiRow = lookup ? lookupGoII(lookup, r.name) : null;
+    const iiRow = lookup ? lookupGoII(lookup, r.name, r.variant) : null;
     let unscored = false;
     if(!iiRow){
       if(!allLookup) continue;                         // merged AA data not loaded yet
-      if(lookupGoII(allLookup, r.name)) continue;      // has AA rows, but none enabled
+      if(lookupGoII(allLookup, r.name, r.variant)) continue;      // has AA rows, but none enabled
       if(disableAllModels) continue;                   // Disable all also hides unscored Go rows
       unscored = true;
     }
