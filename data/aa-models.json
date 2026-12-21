@@ -4613,7 +4613,7 @@
       "name": "Mistral 5 Nano (Max)",
       "slug": "mistral-5-0-nano",
       "intelligence_index": 33,
-      "cost_per_task": 0.56,
+      "cost_per_task": 0.58,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-17"
     },
