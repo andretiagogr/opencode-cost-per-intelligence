@@ -3906,7 +3906,7 @@
       "release_date": "2026-07-16"
     },
     {
-      "name": "Kimi K3.1 Pro",
+      "name": "Kimi K3.1 Pro (Max)",
       "slug": "kimi-k3-1-pro",
       "intelligence_index": 43,
       "cost_per_task": 4.59,
@@ -3920,6 +3920,14 @@
       "cost_per_task": null,
       "median_output_tokens_per_second": null,
       "release_date": "2026-10-23"
+    },
+    {
+      "name": "Kimi K3.2 Flash",
+      "slug": "kimi-k3-2-flash",
+      "intelligence_index": 43,
+      "cost_per_task": null,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-21"
     },
     {
       "name": "Kimi K3 (Low)",
@@ -4117,7 +4125,7 @@
       "name": "Ling 3.2 Flash",
       "slug": "ling-3-2-flash",
       "intelligence_index": 29,
-      "cost_per_task": 1.05,
+      "cost_per_task": 4.2,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-05"
     },

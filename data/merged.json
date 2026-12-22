@@ -772,8 +772,8 @@
       "release_date": "2026-12-17"
     },
     {
-      "name": "Kimi K3.1 Pro",
-      "label": "Kimi K3.1 Pro",
+      "name": "Kimi K3.1 Pro (Max)",
+      "label": "Kimi K3.1 Pro (Max)",
       "slug": "kimi-k3-1-pro",
       "intelligence_index": 43,
       "aa_cost_per_task": 4.59,
@@ -1271,26 +1271,6 @@
       "pricing_mode": "aa-standard",
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-21"
-    },
-    {
-      "name": "Ling 3.2 Flash",
-      "label": "Ling 3.2 Flash",
-      "slug": "ling-3-2-flash",
-      "intelligence_index": 29,
-      "aa_cost_per_task": 1.05,
-      "aa_cost_per_task_standard": 1.05,
-      "aa_cost_per_task_used": 1.05,
-      "go_model": null,
-      "go_monthly_limit": null,
-      "go_limited_regions": null,
-      "go_effective_cost_per_task": 1.05,
-      "cost_per_intelligence_point": 0.03620689655172414,
-      "intelligence_per_dollar": 27.619047619047617,
-      "monthly_task_capacity": null,
-      "cost_source": "AA provider",
-      "pricing_mode": "aa-standard",
-      "median_output_tokens_per_second": null,
-      "release_date": "2026-12-05"
     },
     {
       "name": "Claude Opus 5.5 (Low, Default Fallback)",
@@ -2011,6 +1991,26 @@
       "pricing_mode": "aa-standard",
       "median_output_tokens_per_second": null,
       "release_date": "2026-10-12"
+    },
+    {
+      "name": "Ling 3.2 Flash",
+      "label": "Ling 3.2 Flash",
+      "slug": "ling-3-2-flash",
+      "intelligence_index": 29,
+      "aa_cost_per_task": 4.2,
+      "aa_cost_per_task_standard": 4.2,
+      "aa_cost_per_task_used": 4.2,
+      "go_model": null,
+      "go_monthly_limit": null,
+      "go_limited_regions": null,
+      "go_effective_cost_per_task": 4.2,
+      "cost_per_intelligence_point": 0.14482758620689656,
+      "intelligence_per_dollar": 6.904761904761904,
+      "monthly_task_capacity": null,
+      "cost_source": "AA provider",
+      "pricing_mode": "aa-standard",
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-05"
     },
     {
       "name": "Gemini 4 Carbon (High)",
