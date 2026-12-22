@@ -506,6 +506,46 @@
       "release_date": "2026-09-22"
     },
     {
+      "name": "Claude Opus 5.6 (Max, Default Fallback)",
+      "slug": "claude-opus-5-6",
+      "intelligence_index": 65,
+      "cost_per_task": 11.56,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-21"
+    },
+    {
+      "name": "Claude Opus 5.6 (High, Default Fallback)",
+      "slug": "claude-opus-5-6-high",
+      "intelligence_index": 61,
+      "cost_per_task": 2.2,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-21"
+    },
+    {
+      "name": "Claude Opus 5.6 (Low, Default Fallback)",
+      "slug": "claude-opus-5-6-low",
+      "intelligence_index": 59,
+      "cost_per_task": 1.44,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-21"
+    },
+    {
+      "name": "Claude Opus 5.6 (Medium, Default Fallback)",
+      "slug": "claude-opus-5-6-medium",
+      "intelligence_index": 59,
+      "cost_per_task": 1.62,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-21"
+    },
+    {
+      "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+      "slug": "claude-opus-5-6-xhigh",
+      "intelligence_index": 62,
+      "cost_per_task": 3.48,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-21"
+    },
+    {
       "name": "Claude Opus 5 (High)",
       "slug": "claude-opus-5-high",
       "intelligence_index": null,
@@ -608,6 +648,46 @@
       "cost_per_task": 4.96,
       "median_output_tokens_per_second": null,
       "release_date": "2026-09-28"
+    },
+    {
+      "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+      "slug": "claude-sonnet-5-6",
+      "intelligence_index": 59,
+      "cost_per_task": 7.89,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-21"
+    },
+    {
+      "name": "Claude Sonnet 5.6 (High, Default Fallback)",
+      "slug": "claude-sonnet-5-6-high",
+      "intelligence_index": 54,
+      "cost_per_task": 1.42,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-21"
+    },
+    {
+      "name": "Claude Sonnet 5.6 (Low, Default Fallback)",
+      "slug": "claude-sonnet-5-6-low",
+      "intelligence_index": 46,
+      "cost_per_task": 0.56,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-21"
+    },
+    {
+      "name": "Claude Sonnet 5.6 (Medium, Default Fallback)",
+      "slug": "claude-sonnet-5-6-medium",
+      "intelligence_index": 49,
+      "cost_per_task": 0.74,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-21"
+    },
+    {
+      "name": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
+      "slug": "claude-sonnet-5-6-xhigh",
+      "intelligence_index": 57,
+      "cost_per_task": 2.83,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-21"
     },
     {
       "name": "Claude Sonnet 5 (High)",
@@ -2826,6 +2906,14 @@
       "release_date": "2026-12-11"
     },
     {
+      "name": "GPT-6.3 Astra (Max, Default System Prompt)",
+      "slug": "gpt-6-3-astra-default-system-prompt",
+      "intelligence_index": null,
+      "cost_per_task": null,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-11"
+    },
+    {
       "name": "GPT-6.3 Astra (High)",
       "slug": "gpt-6-3-astra-high",
       "intelligence_index": 58,
@@ -4850,6 +4938,22 @@
       "release_date": "2026-12-08"
     },
     {
+      "name": "Muse Ember 1.1 (High)",
+      "slug": "muse-ember-1-1-high",
+      "intelligence_index": 34,
+      "cost_per_task": 0.063,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-08"
+    },
+    {
+      "name": "Muse Ember 1.1 (Xhigh)",
+      "slug": "muse-ember-1-1-xhigh",
+      "intelligence_index": 35,
+      "cost_per_task": 0.0733,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-08"
+    },
+    {
       "name": "Muse Ember (Xhigh)",
       "slug": "muse-ember-xhigh",
       "intelligence_index": null,
@@ -6189,7 +6293,7 @@
       "name": "Beam 1.0",
       "slug": "reflection-beam",
       "intelligence_index": 15,
-      "cost_per_task": 0.41,
+      "cost_per_task": 0.5,
       "median_output_tokens_per_second": null,
       "release_date": "2026-10-16"
     },
@@ -6440,6 +6544,14 @@
       "cost_per_task": null,
       "median_output_tokens_per_second": null,
       "release_date": "2026-09-18"
+    },
+    {
+      "name": "SubQ Savant 1.5",
+      "slug": "subq-savant-1-5",
+      "intelligence_index": 37,
+      "cost_per_task": 0.91,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-21"
     },
     {
       "name": "Tencent Hy4",

@@ -145,7 +145,7 @@
     "limited_regions": false
   },
   "Step 5 New": {
-    "limit": 60.0,
+    "limit": 15.0,
     "contributor": false,
     "limited_regions": false
   },
