@@ -1,5 +1,5 @@
 {
-  "Beam New": {
+  "Beam": {
     "limit": null,
     "contributor": true,
     "limited_regions": true
@@ -14,6 +14,11 @@
     "contributor": false,
     "limited_regions": false
   },
+  "DeepSeek V4.1 Flash 1214 Fast New": {
+    "limit": 20.0,
+    "contributor": false,
+    "limited_regions": false
+  },
   "DeepSeek V4.1 Flash 1214 New": {
     "limit": 100.0,
     "contributor": false,
@@ -24,12 +29,17 @@
     "contributor": false,
     "limited_regions": false
   },
+  "GLM-5.3 Fast New": {
+    "limit": 20.0,
+    "contributor": false,
+    "limited_regions": false
+  },
   "GLM-5.3-Flash": {
     "limit": 60.0,
     "contributor": false,
     "limited_regions": false
   },
-  "GLM-5.4 New": {
+  "GLM-5.4": {
     "limit": 15.0,
     "contributor": false,
     "limited_regions": false
@@ -52,7 +62,7 @@
   "Grok 4.7": {
     "limit": 15.0,
     "contributor": false,
-    "limited_regions": false
+    "limited_regions": true
   },
   "Hy4": {
     "limit": 60.0,
@@ -79,6 +89,16 @@
     "contributor": false,
     "limited_regions": false
   },
+  "Kimi K3.1 Pro Fast New": {
+    "limit": 20.0,
+    "contributor": false,
+    "limited_regions": false
+  },
+  "Kimi K3.2 Flash New": {
+    "limit": 15.0,
+    "contributor": false,
+    "limited_regions": false
+  },
   "LongCat-2.5": {
     "limit": 60.0,
     "contributor": false,
@@ -99,7 +119,7 @@
     "contributor": false,
     "limited_regions": false
   },
-  "MiniMax M4 New": {
+  "MiniMax M4": {
     "limit": 15.0,
     "contributor": false,
     "limited_regions": false
@@ -112,16 +132,6 @@
   "Muse Ember 1.1 New": {
     "limit": 60.0,
     "contributor": false,
-    "limited_regions": true
-  },
-  "Muse Spark 1.2": {
-    "limit": 60.0,
-    "contributor": true,
-    "limited_regions": true
-  },
-  "Muse Spark 1.3": {
-    "limit": 60.0,
-    "contributor": true,
     "limited_regions": true
   },
   "Qwen3.7 Plus": {
@@ -144,12 +154,12 @@
     "contributor": false,
     "limited_regions": false
   },
-  "Step 5 New": {
+  "Step 5": {
     "limit": 15.0,
     "contributor": false,
     "limited_regions": false
   },
-  "SubQ Savant 1.4 Free New": {
+  "SubQ Savant 1.4 Free": {
     "limit": null,
     "contributor": false,
     "limited_regions": true

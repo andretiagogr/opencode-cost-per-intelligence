@@ -2906,14 +2906,6 @@
       "release_date": "2026-12-11"
     },
     {
-      "name": "GPT-6.3 Astra (Max, Default System Prompt)",
-      "slug": "gpt-6-3-astra-default-system-prompt",
-      "intelligence_index": null,
-      "cost_per_task": null,
-      "median_output_tokens_per_second": null,
-      "release_date": "2026-12-11"
-    },
-    {
       "name": "GPT-6.3 Astra (High)",
       "slug": "gpt-6-3-astra-high",
       "intelligence_index": 58,
@@ -2940,6 +2932,14 @@
     {
       "name": "GPT-6.3 Astra (Persistent)",
       "slug": "gpt-6-3-astra-persistent",
+      "intelligence_index": null,
+      "cost_per_task": null,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-11"
+    },
+    {
+      "name": "GPT-6.3 Astra (Max, Pre-Release, No Default System Prompt)",
+      "slug": "gpt-6-3-astra-pre-release",
       "intelligence_index": null,
       "cost_per_task": null,
       "median_output_tokens_per_second": null,
@@ -3922,10 +3922,10 @@
       "release_date": "2026-10-23"
     },
     {
-      "name": "Kimi K3.2 Flash",
+      "name": "Kimi K3.2 Flash (Max)",
       "slug": "kimi-k3-2-flash",
       "intelligence_index": 43,
-      "cost_per_task": null,
+      "cost_per_task": 1.54,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-21"
     },
@@ -4981,7 +4981,7 @@
       "name": "Muse Glimmer 1.5 (Xhigh)",
       "slug": "muse-glimmer-1-5",
       "intelligence_index": 31,
-      "cost_per_task": null,
+      "cost_per_task": 2.77,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-18"
     },
@@ -6557,7 +6557,7 @@
       "name": "SubQ Savant 1.5",
       "slug": "subq-savant-1-5",
       "intelligence_index": 37,
-      "cost_per_task": 0.91,
+      "cost_per_task": 0.89,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-21"
     },
