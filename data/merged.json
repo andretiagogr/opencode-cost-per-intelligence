@@ -1,8 +1,8 @@
 {
   "intelligence_index_version": 5.1,
   "plan_price": 10.0,
-  "snapshot_date": "2026-12-23",
-  "aa_snapshot_date": "2026-12-23",
+  "snapshot_date": "2026-12-24",
+  "aa_snapshot_date": "2026-12-24",
   "build_date": "2026-12-23",
   "rows": [
     {
@@ -511,6 +511,26 @@
       "release_date": "2026-10-26"
     },
     {
+      "name": "SubQ Savant 1.5",
+      "label": "SubQ Savant 1.5",
+      "slug": "subq-savant-1-5",
+      "intelligence_index": 37,
+      "aa_cost_per_task": 0.92,
+      "aa_cost_per_task_standard": 0.92,
+      "aa_cost_per_task_used": 0.92,
+      "go_model": "SubQ Savant 1.5 New",
+      "go_monthly_limit": 30.0,
+      "go_limited_regions": true,
+      "go_effective_cost_per_task": 0.30666666666666664,
+      "cost_per_intelligence_point": 0.008288288288288287,
+      "intelligence_per_dollar": 120.65217391304348,
+      "monthly_task_capacity": 32.608695652173914,
+      "cost_source": "Go",
+      "pricing_mode": "go-standard",
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-21"
+    },
+    {
       "name": "Gemini Helium (Low)",
       "label": "Gemini Helium (Low)",
       "slug": "gemini-helium-low",
@@ -949,26 +969,6 @@
       "monthly_task_capacity": 9.740259740259742,
       "cost_source": "Go",
       "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": null,
-      "release_date": "2026-12-21"
-    },
-    {
-      "name": "SubQ Savant 1.5",
-      "label": "SubQ Savant 1.5",
-      "slug": "subq-savant-1-5",
-      "intelligence_index": 37,
-      "aa_cost_per_task": 0.89,
-      "aa_cost_per_task_standard": 0.89,
-      "aa_cost_per_task_used": 0.89,
-      "go_model": null,
-      "go_monthly_limit": null,
-      "go_limited_regions": null,
-      "go_effective_cost_per_task": 0.89,
-      "cost_per_intelligence_point": 0.024054054054054055,
-      "intelligence_per_dollar": 41.573033707865164,
-      "monthly_task_capacity": null,
-      "cost_source": "AA provider",
-      "pricing_mode": "aa-standard",
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-21"
     },

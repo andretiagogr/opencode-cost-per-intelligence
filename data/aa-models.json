@@ -6549,7 +6549,7 @@
       "name": "SubQ Savant 1.5",
       "slug": "subq-savant-1-5",
       "intelligence_index": 37,
-      "cost_per_task": 0.89,
+      "cost_per_task": 0.92,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-21"
     },
