@@ -37,7 +37,7 @@
       "name": "Amazon Ergo",
       "slug": "amazon-ergo",
       "intelligence_index": 35,
-      "cost_per_task": 2.12,
+      "cost_per_task": 2.15,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-01"
     },
@@ -317,7 +317,7 @@
       "name": "Claude Fable 5.2 (Max, Default Fallback)",
       "slug": "claude-fable-5-2",
       "intelligence_index": 62,
-      "cost_per_task": 32.63,
+      "cost_per_task": 32.67,
       "median_output_tokens_per_second": null,
       "release_date": "2026-11-09"
     },
@@ -341,7 +341,7 @@
       "name": "Claude Fable 5.2 (Medium, Default Fallback)",
       "slug": "claude-fable-5-2-medium",
       "intelligence_index": 54,
-      "cost_per_task": 4.61,
+      "cost_per_task": 4.57,
       "median_output_tokens_per_second": null,
       "release_date": "2026-11-09"
     },
@@ -349,7 +349,7 @@
       "name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
       "slug": "claude-fable-5-2-xhigh",
       "intelligence_index": 59,
-      "cost_per_task": 18.26,
+      "cost_per_task": 18.22,
       "median_output_tokens_per_second": null,
       "release_date": "2026-11-09"
     },
@@ -509,7 +509,7 @@
       "name": "Claude Opus 5.6 (Max, Default Fallback)",
       "slug": "claude-opus-5-6",
       "intelligence_index": 65,
-      "cost_per_task": 11.56,
+      "cost_per_task": 11.54,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-21"
     },
@@ -613,7 +613,7 @@
       "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
       "slug": "claude-sonnet-5-5",
       "intelligence_index": 52,
-      "cost_per_task": 12.25,
+      "cost_per_task": 12.24,
       "median_output_tokens_per_second": null,
       "release_date": "2026-09-28"
     },
@@ -645,7 +645,7 @@
       "name": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
       "slug": "claude-sonnet-5-5-xhigh",
       "intelligence_index": 46,
-      "cost_per_task": 4.96,
+      "cost_per_task": 4.94,
       "median_output_tokens_per_second": null,
       "release_date": "2026-09-28"
     },
@@ -653,7 +653,7 @@
       "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
       "slug": "claude-sonnet-5-6",
       "intelligence_index": 59,
-      "cost_per_task": 7.89,
+      "cost_per_task": 7.96,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-21"
     },
@@ -685,7 +685,7 @@
       "name": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
       "slug": "claude-sonnet-5-6-xhigh",
       "intelligence_index": 57,
-      "cost_per_task": 2.83,
+      "cost_per_task": 2.84,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-21"
     },
@@ -996,8 +996,8 @@
     {
       "name": "DeepSeek V4.1 Flash 1214 (Max)",
       "slug": "deepseek-v4-1-flash",
-      "intelligence_index": 38,
-      "cost_per_task": 0.97,
+      "intelligence_index": 40,
+      "cost_per_task": 1.17,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-14"
     },
@@ -1036,8 +1036,8 @@
     {
       "name": "DeepSeek V4.1 Flash 1214 (High)",
       "slug": "deepseek-v4-1-flash-1214-high",
-      "intelligence_index": 36,
-      "cost_per_task": 0.96,
+      "intelligence_index": 37,
+      "cost_per_task": 1.14,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-14"
     },
@@ -1213,7 +1213,7 @@
       "name": "ERNIE 5.5 Flash Preview",
       "slug": "ernie-5-5-flash",
       "intelligence_index": 29,
-      "cost_per_task": 1.29,
+      "cost_per_task": 1.15,
       "median_output_tokens_per_second": null,
       "release_date": "2026-11-23"
     },
@@ -1669,7 +1669,7 @@
       "name": "Gemini 4 Carbon (High)",
       "slug": "gemini-4-carbon",
       "intelligence_index": 55,
-      "cost_per_task": 8.8,
+      "cost_per_task": 8.75,
       "median_output_tokens_per_second": null,
       "release_date": "2026-10-28"
     },
@@ -1677,7 +1677,7 @@
       "name": "Gemini 4 Carbon (Low)",
       "slug": "gemini-4-carbon-low",
       "intelligence_index": 50,
-      "cost_per_task": 8.01,
+      "cost_per_task": 8.05,
       "median_output_tokens_per_second": null,
       "release_date": "2026-10-28"
     },
@@ -1685,15 +1685,15 @@
       "name": "Gemini 4 Carbon (Medium)",
       "slug": "gemini-4-carbon-medium",
       "intelligence_index": 53,
-      "cost_per_task": 7.53,
+      "cost_per_task": 7.45,
       "median_output_tokens_per_second": null,
       "release_date": "2026-10-28"
     },
     {
       "name": "Gemini 4 Hydrogen (Xhigh)",
       "slug": "gemini-4-hydrogen",
-      "intelligence_index": 50,
-      "cost_per_task": 3.61,
+      "intelligence_index": 51,
+      "cost_per_task": 3.74,
       "median_output_tokens_per_second": null,
       "release_date": "2026-11-12"
     },
@@ -1701,7 +1701,7 @@
       "name": "Gemini 4 Hydrogen (High)",
       "slug": "gemini-4-hydrogen-high",
       "intelligence_index": 47,
-      "cost_per_task": 2.17,
+      "cost_per_task": 2.19,
       "median_output_tokens_per_second": null,
       "release_date": "2026-11-12"
     },
@@ -1717,7 +1717,7 @@
       "name": "Gemini 4 Hydrogen (Medium)",
       "slug": "gemini-4-hydrogen-medium",
       "intelligence_index": 36,
-      "cost_per_task": 0.9,
+      "cost_per_task": 0.95,
       "median_output_tokens_per_second": null,
       "release_date": "2026-11-12"
     },
@@ -1725,7 +1725,7 @@
       "name": "Gemini 4 Neon (Xhigh)",
       "slug": "gemini-4-neon",
       "intelligence_index": 59,
-      "cost_per_task": 7.52,
+      "cost_per_task": 7.54,
       "median_output_tokens_per_second": null,
       "release_date": "2026-11-18"
     },
@@ -1733,7 +1733,7 @@
       "name": "Gemini 4 Neon (High)",
       "slug": "gemini-4-neon-high",
       "intelligence_index": 57,
-      "cost_per_task": 4.39,
+      "cost_per_task": 4.36,
       "median_output_tokens_per_second": null,
       "release_date": "2026-11-18"
     },
@@ -1765,7 +1765,7 @@
       "name": "Gemini Helium (High)",
       "slug": "gemini-helium-high",
       "intelligence_index": 50,
-      "cost_per_task": 2.28,
+      "cost_per_task": 2.25,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-18"
     },
@@ -2101,7 +2101,7 @@
       "name": "GLM-5.4 (Max)",
       "slug": "glm-5-4",
       "intelligence_index": 37,
-      "cost_per_task": 6.62,
+      "cost_per_task": 6.57,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-02"
     },
@@ -2117,7 +2117,7 @@
       "name": "GLM-5.4 (Low)",
       "slug": "glm-5-4-low",
       "intelligence_index": 27,
-      "cost_per_task": 3.47,
+      "cost_per_task": 3.43,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-02"
     },
@@ -2901,7 +2901,7 @@
       "name": "GPT-6.3 Astra (Max)",
       "slug": "gpt-6-3-astra",
       "intelligence_index": 61,
-      "cost_per_task": 8.06,
+      "cost_per_task": 8.71,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-11"
     },
@@ -2932,8 +2932,8 @@
     {
       "name": "GPT-6.3 Astra (Persistent)",
       "slug": "gpt-6-3-astra-persistent",
-      "intelligence_index": null,
-      "cost_per_task": null,
+      "intelligence_index": 61,
+      "cost_per_task": 30.53,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-11"
     },
@@ -2941,7 +2941,7 @@
       "name": "GPT-6.3 Astra (Xhigh)",
       "slug": "gpt-6-3-astra-xhigh",
       "intelligence_index": 59,
-      "cost_per_task": 3.37,
+      "cost_per_task": 3.38,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-11"
     },
@@ -3397,15 +3397,15 @@
       "name": "Grok 4.7 (Xhigh)",
       "slug": "grok-4-7",
       "intelligence_index": 34,
-      "cost_per_task": 14.89,
+      "cost_per_task": 16.07,
       "median_output_tokens_per_second": null,
       "release_date": "2026-09-21"
     },
     {
       "name": "Grok 4.7 (High)",
       "slug": "grok-4-7-high",
-      "intelligence_index": 33,
-      "cost_per_task": 11.31,
+      "intelligence_index": 34,
+      "cost_per_task": 13.13,
       "median_output_tokens_per_second": null,
       "release_date": "2026-09-21"
     },
@@ -3413,7 +3413,7 @@
       "name": "Grok 4.7 (Low)",
       "slug": "grok-4-7-low",
       "intelligence_index": 28,
-      "cost_per_task": 4.28,
+      "cost_per_task": 4.38,
       "median_output_tokens_per_second": null,
       "release_date": "2026-09-21"
     },
@@ -3549,7 +3549,7 @@
       "name": "Inkling 2 Mini",
       "slug": "inkling-2-mini",
       "intelligence_index": 19,
-      "cost_per_task": 0.71,
+      "cost_per_task": 0.72,
       "median_output_tokens_per_second": null,
       "release_date": "2026-11-20"
     },
@@ -3557,7 +3557,7 @@
       "name": "Inkling 2 Small",
       "slug": "inkling-2-small",
       "intelligence_index": 28,
-      "cost_per_task": 1.37,
+      "cost_per_task": 1.39,
       "median_output_tokens_per_second": null,
       "release_date": "2026-11-05"
     },
@@ -3901,7 +3901,7 @@
       "name": "Kimi K3.1 Pro (Max)",
       "slug": "kimi-k3-1-pro",
       "intelligence_index": 43,
-      "cost_per_task": 4.59,
+      "cost_per_task": 4.55,
       "median_output_tokens_per_second": null,
       "release_date": "2026-10-23"
     },
@@ -3916,8 +3916,8 @@
     {
       "name": "Kimi K3.2 Flash (Max)",
       "slug": "kimi-k3-2-flash",
-      "intelligence_index": 43,
-      "cost_per_task": 1.54,
+      "intelligence_index": 44,
+      "cost_per_task": 1.64,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-21"
     },
@@ -4116,8 +4116,8 @@
     {
       "name": "Ling 3.2 Flash",
       "slug": "ling-3-2-flash",
-      "intelligence_index": 29,
-      "cost_per_task": 4.2,
+      "intelligence_index": 30,
+      "cost_per_task": 4.06,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-05"
     },
@@ -4629,7 +4629,7 @@
       "name": "MiniMax-M4 (Max)",
       "slug": "minimax-m4",
       "intelligence_index": 43,
-      "cost_per_task": 1.91,
+      "cost_per_task": 1.8,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-03"
     },
@@ -4644,8 +4644,8 @@
     {
       "name": "MiniMax-M4 (Low)",
       "slug": "minimax-m4-low",
-      "intelligence_index": 37,
-      "cost_per_task": 1.49,
+      "intelligence_index": 38,
+      "cost_per_task": 1.19,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-03"
     },
@@ -4693,15 +4693,15 @@
       "name": "Mistral 5 Flash (Max)",
       "slug": "mistral-5-0-flash",
       "intelligence_index": 37,
-      "cost_per_task": 0.99,
+      "cost_per_task": 0.97,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-17"
     },
     {
       "name": "Mistral 5 Nano (Max)",
       "slug": "mistral-5-0-nano",
-      "intelligence_index": 33,
-      "cost_per_task": 0.58,
+      "intelligence_index": 34,
+      "cost_per_task": 0.57,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-17"
     },
@@ -4933,7 +4933,7 @@
       "name": "Muse Ember 1.1 (Max)",
       "slug": "muse-ember-1-1",
       "intelligence_index": 37,
-      "cost_per_task": 0.0882,
+      "cost_per_task": 0.0932,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-08"
     },
@@ -4941,15 +4941,15 @@
       "name": "Muse Ember 1.1 (High)",
       "slug": "muse-ember-1-1-high",
       "intelligence_index": 34,
-      "cost_per_task": 0.063,
+      "cost_per_task": 0.066,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-08"
     },
     {
       "name": "Muse Ember 1.1 (Xhigh)",
       "slug": "muse-ember-1-1-xhigh",
-      "intelligence_index": 35,
-      "cost_per_task": 0.0733,
+      "intelligence_index": 36,
+      "cost_per_task": 0.08,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-08"
     },
@@ -5029,7 +5029,7 @@
       "name": "Muse Wonder (Max)",
       "slug": "muse-wonder",
       "intelligence_index": 40,
-      "cost_per_task": 7.83,
+      "cost_per_task": 8.32,
       "median_output_tokens_per_second": null,
       "release_date": "2026-10-12"
     },
@@ -5044,8 +5044,8 @@
     {
       "name": "Muse Wonder (High)",
       "slug": "muse-wonder-high",
-      "intelligence_index": 36,
-      "cost_per_task": 5.21,
+      "intelligence_index": 37,
+      "cost_per_task": 5.64,
       "median_output_tokens_per_second": null,
       "release_date": "2026-10-12"
     },
@@ -5109,7 +5109,7 @@
       "name": "Nemotron 3.5 Super VL",
       "slug": "nemotron-3-5-super-vl",
       "intelligence_index": 13,
-      "cost_per_task": 0.87,
+      "cost_per_task": 0.88,
       "median_output_tokens_per_second": null,
       "release_date": "2026-10-15"
     },
@@ -6237,7 +6237,7 @@
       "name": "Qwen4 35B A3B (Xhigh)",
       "slug": "qwen4-35b-a3b",
       "intelligence_index": 24,
-      "cost_per_task": 0.71,
+      "cost_per_task": 0.69,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-04"
     },
@@ -6261,7 +6261,7 @@
       "name": "Qwen4 35B A3B (Non-reasoning)",
       "slug": "qwen4-35b-a3b-non-reasoning",
       "intelligence_index": 14,
-      "cost_per_task": 0.94,
+      "cost_per_task": 0.93,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-04"
     },
@@ -6269,7 +6269,7 @@
       "name": "Qwen4 Max",
       "slug": "qwen4-max",
       "intelligence_index": 39,
-      "cost_per_task": 3.72,
+      "cost_per_task": 3.65,
       "median_output_tokens_per_second": null,
       "release_date": "2026-11-16"
     },
@@ -6389,7 +6389,7 @@
       "name": "Solar Mini 4.5",
       "slug": "solar-mini-4-5",
       "intelligence_index": 23,
-      "cost_per_task": 1.16,
+      "cost_per_task": 1.09,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-08"
     },
@@ -6532,8 +6532,8 @@
     {
       "name": "Step 5",
       "slug": "step-5",
-      "intelligence_index": 36,
-      "cost_per_task": 1.93,
+      "intelligence_index": 37,
+      "cost_per_task": 1.9,
       "median_output_tokens_per_second": null,
       "release_date": "2026-11-30"
     },
@@ -6548,7 +6548,7 @@
     {
       "name": "SubQ Savant 1.5",
       "slug": "subq-savant-1-5",
-      "intelligence_index": 37,
+      "intelligence_index": 38,
       "cost_per_task": 0.92,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-21"
