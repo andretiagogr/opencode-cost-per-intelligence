@@ -1,8 +1,8 @@
 {
   "intelligence_index_version": 5.1,
   "plan_price": 10.0,
-  "snapshot_date": "2026-12-24",
-  "aa_snapshot_date": "2026-12-24",
+  "snapshot_date": "2026-12-25",
+  "aa_snapshot_date": "2026-12-25",
   "build_date": "2026-12-24",
   "rows": [
     {
@@ -65,26 +65,6 @@
       "median_output_tokens_per_second": null,
       "release_date": "2026-10-16",
       "go_contributor": true
-    },
-    {
-      "name": "Tencent Hy4 Flash",
-      "label": "Tencent Hy4 Flash",
-      "slug": "tencent-hy4-flash",
-      "intelligence_index": 22,
-      "aa_cost_per_task": 0.0675,
-      "aa_cost_per_task_standard": 0.0675,
-      "aa_cost_per_task_used": 0.0675,
-      "go_model": "Hy4 flash",
-      "go_monthly_limit": 100.0,
-      "go_limited_regions": false,
-      "go_effective_cost_per_task": 0.006750000000000001,
-      "cost_per_intelligence_point": 0.00030681818181818186,
-      "intelligence_per_dollar": 3259.2592592592587,
-      "monthly_task_capacity": 1481.4814814814813,
-      "cost_source": "Go",
-      "pricing_mode": "go-standard",
-      "median_output_tokens_per_second": null,
-      "release_date": "2026-11-16"
     },
     {
       "name": "Muse Ember 1.1 (High)",
@@ -248,6 +228,26 @@
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-14",
       "deepseek_variant": "peak"
+    },
+    {
+      "name": "Tencent Hy4 Flash",
+      "label": "Tencent Hy4 Flash",
+      "slug": "tencent-hy4-flash",
+      "intelligence_index": 22,
+      "aa_cost_per_task": 0.0675,
+      "aa_cost_per_task_standard": 0.0675,
+      "aa_cost_per_task_used": 0.0675,
+      "go_model": null,
+      "go_monthly_limit": null,
+      "go_limited_regions": null,
+      "go_effective_cost_per_task": 0.0675,
+      "cost_per_intelligence_point": 0.0030681818181818184,
+      "intelligence_per_dollar": 325.9259259259259,
+      "monthly_task_capacity": null,
+      "cost_source": "AA provider",
+      "pricing_mode": "aa-standard",
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-11-16"
     },
     {
       "name": "DeepSeek V4.1 Flash 1214 (High)",
