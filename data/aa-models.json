@@ -1010,6 +1010,14 @@
       "release_date": "2026-09-10"
     },
     {
+      "name": "DeepSeek V4.1 Flash (Non-reasoning)",
+      "slug": "deepseek-v4-1-flash-0910-non-reasoning",
+      "intelligence_index": null,
+      "cost_per_task": null,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-09-10"
+    },
+    {
       "name": "DeepSeek V4.1 Flash 1017 (Max)",
       "slug": "deepseek-v4-1-flash-1017",
       "intelligence_index": 31,
@@ -1042,12 +1050,12 @@
       "release_date": "2026-12-14"
     },
     {
-      "name": "DeepSeek V4.1 Flash (Non-reasoning)",
-      "slug": "deepseek-v4-1-flash-non-reasoning",
-      "intelligence_index": null,
-      "cost_per_task": null,
+      "name": "DeepSeek V4.1 Flash 1214 (Low)",
+      "slug": "deepseek-v4-1-flash-low",
+      "intelligence_index": 35,
+      "cost_per_task": 0.77,
       "median_output_tokens_per_second": null,
-      "release_date": "2026-09-10"
+      "release_date": "2026-12-14"
     },
     {
       "name": "DeepSeek V4 Flash 0731 (Max)",
@@ -6309,7 +6317,7 @@
       "name": "Beam 1.0",
       "slug": "reflection-beam",
       "intelligence_index": 15,
-      "cost_per_task": 0.39,
+      "cost_per_task": 0.38,
       "median_output_tokens_per_second": null,
       "release_date": "2026-10-16"
     },
