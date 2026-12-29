@@ -1058,6 +1058,14 @@
       "release_date": "2026-12-14"
     },
     {
+      "name": "DeepSeek V4.1 Flash 1214 (Non-reasoning)",
+      "slug": "deepseek-v4-1-flash-non-reasoning",
+      "intelligence_index": 25,
+      "cost_per_task": 0.72,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-14"
+    },
+    {
       "name": "DeepSeek V4 Flash 0731 (Max)",
       "slug": "deepseek-v4-flash",
       "intelligence_index": null,
@@ -3938,6 +3946,38 @@
       "release_date": "2026-12-21"
     },
     {
+      "name": "Kimi K3.2 Flash (High)",
+      "slug": "kimi-k3-2-flash-high",
+      "intelligence_index": 39,
+      "cost_per_task": 0.8,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-21"
+    },
+    {
+      "name": "Kimi K3.2 Flash (Low)",
+      "slug": "kimi-k3-2-flash-low",
+      "intelligence_index": 28,
+      "cost_per_task": 0.35,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-21"
+    },
+    {
+      "name": "Kimi K3.2 Flash (Medium)",
+      "slug": "kimi-k3-2-flash-medium",
+      "intelligence_index": 33,
+      "cost_per_task": 0.59,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-21"
+    },
+    {
+      "name": "Kimi K3.2 Flash (Xhigh)",
+      "slug": "kimi-k3-2-flash-xhigh",
+      "intelligence_index": 41,
+      "cost_per_task": 0.96,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-21"
+    },
+    {
       "name": "Kimi K3 (Low)",
       "slug": "kimi-k3-low",
       "intelligence_index": null,
@@ -4141,7 +4181,7 @@
       "name": "Ling 3.3 Flash",
       "slug": "ling-3-3-flash",
       "intelligence_index": 41,
-      "cost_per_task": null,
+      "cost_per_task": 4.58,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-25"
     },
