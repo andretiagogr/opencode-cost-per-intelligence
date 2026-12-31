@@ -1693,7 +1693,7 @@
       "name": "Gemini 4 Carbon (High)",
       "slug": "gemini-4-carbon",
       "intelligence_index": 55,
-      "cost_per_task": 8.75,
+      "cost_per_task": 8.74,
       "median_output_tokens_per_second": null,
       "release_date": "2026-10-28"
     },
@@ -1709,7 +1709,7 @@
       "name": "Gemini 4 Carbon (Medium)",
       "slug": "gemini-4-carbon-medium",
       "intelligence_index": 53,
-      "cost_per_task": 7.45,
+      "cost_per_task": 7.44,
       "median_output_tokens_per_second": null,
       "release_date": "2026-10-28"
     },
@@ -1717,7 +1717,7 @@
       "name": "Gemini 4 Hydrogen (Xhigh)",
       "slug": "gemini-4-hydrogen",
       "intelligence_index": 51,
-      "cost_per_task": 3.74,
+      "cost_per_task": 3.72,
       "median_output_tokens_per_second": null,
       "release_date": "2026-11-12"
     },
@@ -1749,7 +1749,7 @@
       "name": "Gemini 4 Neon (Xhigh)",
       "slug": "gemini-4-neon",
       "intelligence_index": 59,
-      "cost_per_task": 10.81,
+      "cost_per_task": 10.79,
       "median_output_tokens_per_second": null,
       "release_date": "2026-11-18"
     },
@@ -1781,7 +1781,7 @@
       "name": "Gemini Helium (Xhigh)",
       "slug": "gemini-helium",
       "intelligence_index": 55,
-      "cost_per_task": 3.8,
+      "cost_per_task": 3.78,
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-18"
     },
@@ -3421,7 +3421,7 @@
       "name": "Grok 4.7 (Xhigh)",
       "slug": "grok-4-7",
       "intelligence_index": 34,
-      "cost_per_task": 16.07,
+      "cost_per_task": 14.48,
       "median_output_tokens_per_second": null,
       "release_date": "2026-09-21"
     },
@@ -3429,7 +3429,7 @@
       "name": "Grok 4.7 (High)",
       "slug": "grok-4-7-high",
       "intelligence_index": 34,
-      "cost_per_task": 13.13,
+      "cost_per_task": 11.6,
       "median_output_tokens_per_second": null,
       "release_date": "2026-09-21"
     },
@@ -3437,7 +3437,7 @@
       "name": "Grok 4.7 (Low)",
       "slug": "grok-4-7-low",
       "intelligence_index": 28,
-      "cost_per_task": 4.38,
+      "cost_per_task": 4.28,
       "median_output_tokens_per_second": null,
       "release_date": "2026-09-21"
     },
