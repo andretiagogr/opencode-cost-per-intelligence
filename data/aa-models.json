@@ -3458,6 +3458,38 @@
       "release_date": "2025-09-19"
     },
     {
+      "name": "Grok 5 (Max)",
+      "slug": "grok-5",
+      "intelligence_index": 60,
+      "cost_per_task": 6.97,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-31"
+    },
+    {
+      "name": "Grok 5 (High)",
+      "slug": "grok-5-high",
+      "intelligence_index": 60,
+      "cost_per_task": 2.98,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-31"
+    },
+    {
+      "name": "Grok 5 (Low)",
+      "slug": "grok-5-low",
+      "intelligence_index": 48,
+      "cost_per_task": 0.47,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-31"
+    },
+    {
+      "name": "Grok 5 (Medium)",
+      "slug": "grok-5-medium",
+      "intelligence_index": 57,
+      "cost_per_task": 1.76,
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-31"
+    },
+    {
       "name": "Grok Beta",
       "slug": "grok-beta",
       "intelligence_index": null,
@@ -6674,7 +6706,7 @@
       "release_date": "2025-01-30"
     },
     {
-      "name": "Xing4.1-flash",
+      "name": "Xing4.1-Flash",
       "slug": "xing4-1-flash",
       "intelligence_index": 33,
       "cost_per_task": null,

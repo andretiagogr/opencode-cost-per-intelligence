@@ -3,7 +3,7 @@
   "plan_price": 10.0,
   "snapshot_date": "2027-01-01",
   "aa_snapshot_date": "2027-01-01",
-  "build_date": "2026-12-31",
+  "build_date": "2027-01-01",
   "rows": [
     {
       "name": "Command A+",
@@ -693,6 +693,26 @@
       "pricing_mode": "aa-standard",
       "median_output_tokens_per_second": null,
       "release_date": "2026-11-17"
+    },
+    {
+      "name": "Grok 5 (Low)",
+      "label": "Grok 5 (Low)",
+      "slug": "grok-5-low",
+      "intelligence_index": 48,
+      "aa_cost_per_task": 0.47,
+      "aa_cost_per_task_standard": 0.47,
+      "aa_cost_per_task_used": 0.47,
+      "go_model": null,
+      "go_monthly_limit": null,
+      "go_limited_regions": null,
+      "go_effective_cost_per_task": 0.47,
+      "cost_per_intelligence_point": 0.009791666666666666,
+      "intelligence_per_dollar": 102.1276595744681,
+      "monthly_task_capacity": null,
+      "cost_source": "AA provider",
+      "pricing_mode": "aa-standard",
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-31"
     },
     {
       "name": "Qwen4 35B A3B (Xhigh)",
@@ -1437,6 +1457,26 @@
       "release_date": "2026-10-07"
     },
     {
+      "name": "Grok 5 (Medium)",
+      "label": "Grok 5 (Medium)",
+      "slug": "grok-5-medium",
+      "intelligence_index": 57,
+      "aa_cost_per_task": 1.76,
+      "aa_cost_per_task_standard": 1.76,
+      "aa_cost_per_task_used": 1.76,
+      "go_model": null,
+      "go_monthly_limit": null,
+      "go_limited_regions": null,
+      "go_effective_cost_per_task": 1.76,
+      "cost_per_intelligence_point": 0.030877192982456142,
+      "intelligence_per_dollar": 32.38636363636363,
+      "monthly_task_capacity": null,
+      "cost_source": "AA provider",
+      "pricing_mode": "aa-standard",
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-31"
+    },
+    {
       "name": "Claude Sonnet 5.5 (Medium, Default Fallback)",
       "label": "Claude Sonnet 5.5 (Medium, Default Fallback)",
       "slug": "claude-sonnet-5-5-medium",
@@ -1675,6 +1715,26 @@
       "pricing_mode": "aa-standard",
       "median_output_tokens_per_second": null,
       "release_date": "2026-11-05"
+    },
+    {
+      "name": "Grok 5 (High)",
+      "label": "Grok 5 (High)",
+      "slug": "grok-5-high",
+      "intelligence_index": 60,
+      "aa_cost_per_task": 2.98,
+      "aa_cost_per_task_standard": 2.98,
+      "aa_cost_per_task_used": 2.98,
+      "go_model": null,
+      "go_monthly_limit": null,
+      "go_limited_regions": null,
+      "go_effective_cost_per_task": 2.98,
+      "cost_per_intelligence_point": 0.049666666666666665,
+      "intelligence_per_dollar": 20.13422818791946,
+      "monthly_task_capacity": null,
+      "cost_source": "AA provider",
+      "pricing_mode": "aa-standard",
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-31"
     },
     {
       "name": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
@@ -2055,6 +2115,26 @@
       "pricing_mode": "aa-standard",
       "median_output_tokens_per_second": null,
       "release_date": "2026-12-25"
+    },
+    {
+      "name": "Grok 5 (Max)",
+      "label": "Grok 5 (Max)",
+      "slug": "grok-5",
+      "intelligence_index": 60,
+      "aa_cost_per_task": 6.97,
+      "aa_cost_per_task_standard": 6.97,
+      "aa_cost_per_task_used": 6.97,
+      "go_model": null,
+      "go_monthly_limit": null,
+      "go_limited_regions": null,
+      "go_effective_cost_per_task": 6.97,
+      "cost_per_intelligence_point": 0.11616666666666667,
+      "intelligence_per_dollar": 8.608321377331421,
+      "monthly_task_capacity": null,
+      "cost_source": "AA provider",
+      "pricing_mode": "aa-standard",
+      "median_output_tokens_per_second": null,
+      "release_date": "2026-12-31"
     },
     {
       "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
